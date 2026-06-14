@@ -1,0 +1,166 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<cd:DialogEx
+    x:Class="IOApp.Dialogs.DownloadPlaylistDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:af="using:IOApp.Features"
+    xmlns:ag="using:IOApp.Gens"
+    xmlns:cb="using:IOCore.Base"
+    xmlns:cd="using:IOCore.Dialogs"
+    xmlns:cui="using:IOCore.UI"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:dialogs="using:IOApp.Dialogs"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <cd:DialogEx.Resources>
+        <dialogs:DownloadPlaylistDialogProxy x:Name="Proxy" _="{x:Bind}" />
+    </cd:DialogEx.Resources>
+
+    <Grid>
+        <Grid
+            Width="560"
+            Height="400"
+            Padding="10"
+            Background="{ThemeResource PageBackground}"
+            RowDefinitions="Auto,*"
+            RowSpacing="10">
+            <Grid ColumnDefinitions="*,Auto">
+                <RadioButtons ItemsSource="{x:Bind ModeItems}" MaxColumns="2">
+                    <RadioButtons.ItemTemplate>
+                        <DataTemplate>
+                            <RadioButton Command="{Binding _.BuildMediaStreamsCommand, Source={StaticResource Proxy}}" IsChecked="{Binding IsSelected, Mode=TwoWay}">
+                                <TextBlock VerticalAlignment="Center" Text="{Binding Value, Mode=OneWay}" />
+                            </RadioButton>
+                        </DataTemplate>
+                    </RadioButtons.ItemTemplate>
+                </RadioButtons>
+
+                <TextBlock
+                    Grid.Column="1"
+                    Margin="0,0,40,0"
+                    VerticalAlignment="Center"
+                    Foreground="{ThemeResource Foreground2}"
+                    Text="{x:Bind UnifiedStreamItems.Count, Mode=OneWay, Converter={StaticResource ItemCounter}}" />
+            </Grid>
+
+            <cui:AZ Grid.Row="1" IsA="{x:Bind UnifiedStreamItems.IsEmpty, Mode=OneWay}">
+                <cui:AZ.A>
+                    <cui:EmptyList
+                        VerticalAlignment="Center"
+                        Icon="&#xEBD3;"
+                        Text="{ag:SR K=CopyPasteThenScan}" />
+                </cui:AZ.A>
+                <cui:AZ.B>
+                    <Grid RowDefinitions="*,Auto" RowSpacing="15">
+                        <ListView ItemsSource="{x:Bind UnifiedStreamItems}">
+                            <ListView.ItemTemplate>
+                                <DataTemplate x:DataType="af:DownloadItem">
+                                    <Grid
+                                        Width="520"
+                                        Margin="0,12"
+                                        ColumnDefinitions="96,*,Auto"
+                                        ColumnSpacing="15">
+                                        <Grid
+                                            Width="96"
+                                            Height="54"
+                                            VerticalAlignment="Top"
+                                            Background="{ThemeResource HudBackground}">
+                                            <FontIcon FontSize="40" Glyph="&#xEA69;" />
+                                            <Image
+                                                Width="96"
+                                                Height="54"
+                                                Source="{x:Bind ThumbnailUrl, Mode=OneWay}"
+                                                Stretch="Uniform" />
+                                            <Border
+                                                Margin="2"
+                                                Padding="4,2"
+                                                HorizontalAlignment="Right"
+                                                VerticalAlignment="Bottom"
+                                                Background="#b0000000"
+                                                CornerRadius="2">
+                                                <TextBlock
+                                                    FontSize="12"
+                                                    Foreground="#fff"
+                                                    Text="{x:Bind Duration, Mode=OneWay, Converter={StaticResource ToTimeText}}"
+                                                    Visibility="{x:Bind Duration.TotalSeconds, Mode=OneWay, ConverterParameter=0, Converter={StaticResource GreaterThan}}" />
+                                            </Border>
+                                        </Grid>
+
+                                        <StackPanel Grid.Column="1" Spacing="5">
+                                            <TextBlock
+                                                MaxLines="3"
+                                                Text="{x:Bind Title, Mode=OneWay}"
+                                                TextWrapping="Wrap" />
+                                            <StackPanel Orientation="Horizontal">
+                                                <TextBlock
+                                                    Margin="0,0,10,0"
+                                                    FontSize="12"
+                                                    Foreground="{ThemeResource Foreground2}"
+                                                    Text="{x:Bind Text}"
+                                                    Visibility="{x:Bind Text, Mode=OneWay, Converter={StaticResource InvertedIsNullOrEmptyText}}" />
+                                                <TextBlock
+                                                    FontSize="12"
+                                                    Foreground="{ThemeResource Foreground2}"
+                                                    Text="{x:Bind Size, Mode=OneWay, Converter={StaticResource FileSizeToText}}"
+                                                    Visibility="{x:Bind Size, Mode=OneWay, ConverterParameter=0, Converter={StaticResource GreaterThan}}" />
+                                            </StackPanel>
+                                        </StackPanel>
+                                    </Grid>
+                                </DataTemplate>
+                            </ListView.ItemTemplate>
+                        </ListView>
+
+                        <Grid
+                            Grid.Row="1"
+                            ColumnDefinitions="*,100,Auto"
+                            Visibility="{x:Bind UnifiedStreamItems.IsMultiple, Mode=OneWay}">
+                            <cui:ComboBoxEx
+                                HorizontalAlignment="Stretch"
+                                Corner="None"
+                                DisplayMemberPath="Value"
+                                IsEnabled="{x:Bind Status.IsNotProcessing, Mode=OneWay}"
+                                ItemsSource="{x:Bind QualitySelection.Items}"
+                                SelectedIndex="{x:Bind QualitySelection.SelectedIndex, Mode=TwoWay}"
+                                ToolTipService.ToolTip="{ag:SR K=MaxQuality}">
+                                <cui:ComboBoxEx.ItemContainerStyle>
+                                    <Style TargetType="ComboBoxItem">
+                                        <Setter Property="cb:Bind.IsEnabled" Value="IsEnabled" />
+                                    </Style>
+                                </cui:ComboBoxEx.ItemContainerStyle>
+                            </cui:ComboBoxEx>
+
+                            <cui:ComboBoxEx
+                                Grid.Column="1"
+                                HorizontalAlignment="Stretch"
+                                Corner="None"
+                                DisplayMemberPath="Value"
+                                IsEnabled="{x:Bind Status.IsNotProcessing, Mode=OneWay}"
+                                ItemsSource="{x:Bind AudioLanguageSelection.Items}"
+                                SelectedIndex="{x:Bind AudioLanguageSelection.SelectedIndex, Mode=TwoWay}"
+                                ToolTipService.ToolTip="{ag:SR K=Language}">
+                                <cui:ComboBoxEx.ItemContainerStyle>
+                                    <Style TargetType="ComboBoxItem">
+                                        <Setter Property="cb:Bind.IsEnabled" Value="IsEnabled" />
+                                    </Style>
+                                </cui:ComboBoxEx.ItemContainerStyle>
+                            </cui:ComboBoxEx>
+
+                            <cui:ABIconButton
+                                Grid.Column="2"
+                                CheckedIcon="&#xE896;"
+                                Command="{x:Bind DownloadAllCommand}"
+                                CommandParameter="{Binding RelativeSource={RelativeSource Self}}"
+                                Corner="None"
+                                Icon="&#xE71A;"
+                                IsChecked="{x:Bind Status.IsNotProcessing, Mode=OneWay}"
+                                IsEnabled="{x:Bind Status.IsNotLoading, Mode=OneWay}"
+                                IsThemeEnabled="True"
+                                Scheme="Theme" />
+                        </Grid>
+                    </Grid>
+                </cui:AZ.B>
+            </cui:AZ>
+        </Grid>
+    </Grid>
+</cd:DialogEx>

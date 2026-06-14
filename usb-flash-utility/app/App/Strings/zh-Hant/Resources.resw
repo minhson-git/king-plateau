@@ -1,0 +1,2426 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="About" xml:space="preserve">
+    <value>關於</value>
+  </data>
+  <data name="Activate" xml:space="preserve">
+    <value>啟用</value>
+  </data>
+  <data name="ActivateAll" xml:space="preserve">
+    <value>全部激活</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="AddAudio" xml:space="preserve">
+    <value>添加音訊</value>
+  </data>
+  <data name="AddAudios" xml:space="preserve">
+    <value>添加音訊</value>
+  </data>
+  <data name="AddFile" xml:space="preserve">
+    <value>新增文件</value>
+  </data>
+  <data name="AddFileAndFolder" xml:space="preserve">
+    <value>新增檔案和資料夾</value>
+  </data>
+  <data name="AddFileOrFolder" xml:space="preserve">
+    <value>新增檔案或資料夾</value>
+  </data>
+  <data name="AddFiles" xml:space="preserve">
+    <value>新增文件</value>
+  </data>
+  <data name="AddFilesAndFolders" xml:space="preserve">
+    <value>新增檔案和資料夾</value>
+  </data>
+  <data name="AddFilesOrFolders" xml:space="preserve">
+    <value>新增檔案或資料夾</value>
+  </data>
+  <data name="AddFolder" xml:space="preserve">
+    <value>新增資料夾</value>
+  </data>
+  <data name="AddFolders" xml:space="preserve">
+    <value>新增資料夾</value>
+  </data>
+  <data name="AddImage" xml:space="preserve">
+    <value>新增圖片</value>
+  </data>
+  <data name="AddImages" xml:space="preserve">
+    <value>新增圖片</value>
+  </data>
+  <data name="AddVideo" xml:space="preserve">
+    <value>新增影片</value>
+  </data>
+  <data name="AddVideoOrAudio" xml:space="preserve">
+    <value>添加視頻或音頻</value>
+  </data>
+  <data name="AddVideos" xml:space="preserve">
+    <value>新增影片</value>
+  </data>
+  <data name="AddVideosOrAudios" xml:space="preserve">
+    <value>添加視頻或音頻</value>
+  </data>
+  <data name="Advanced" xml:space="preserve">
+    <value>先進的</value>
+  </data>
+  <data name="After" xml:space="preserve">
+    <value>後</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="AllApps" xml:space="preserve">
+    <value>所有應用程式</value>
+  </data>
+  <data name="AlreadyExisting" xml:space="preserve">
+    <value>親愛的</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>申請</value>
+  </data>
+  <data name="ApplyThisSettingToAllItems" xml:space="preserve">
+    <value>將此設定套用至所有項目</value>
+  </data>
+  <data name="ApplyToAll" xml:space="preserve">
+    <value>全部应用</value>
+  </data>
+  <data name="Argument" xml:space="preserve">
+    <value>爭論</value>
+  </data>
+  <data name="Arguments" xml:space="preserve">
+    <value>論據</value>
+  </data>
+  <data name="Ascending" xml:space="preserve">
+    <value>升序</value>
+  </data>
+  <data name="AspectRatio" xml:space="preserve">
+    <value>縱橫比</value>
+  </data>
+  <data name="Audio" xml:space="preserve">
+    <value>聲音的</value>
+  </data>
+  <data name="AudioInfo" xml:space="preserve">
+    <value>音訊訊息</value>
+  </data>
+  <data name="Audios" xml:space="preserve">
+    <value>聲音的</value>
+  </data>
+  <data name="Auto" xml:space="preserve">
+    <value>汽車</value>
+  </data>
+  <data name="AutoPlay" xml:space="preserve">
+    <value>自动播放</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>回去</value>
+  </data>
+  <data name="BatchLimit" xml:space="preserve">
+    <value>批量操作限制：{0} 个驱动器</value>
+  </data>
+  <data name="BatchLimitDesc" xml:space="preserve">
+    <value>试用版每次最多支持 {0} 个 USB 驱动器的批量操作。
+如需同时处理无限数量的设备，请升级至高级版 (Premium)。</value>
+  </data>
+  <data name="BatchLimitMessage" xml:space="preserve">
+    <value>免费版：每次 gao 限 {0} 个分区</value>
+  </data>
+  <data name="BlackAndWhite" xml:space="preserve">
+    <value>黑，白</value>
+  </data>
+  <data name="BlackAndWhiteF" xml:space="preserve">
+    <value>黑，白</value>
+  </data>
+  <data name="Block" xml:space="preserve">
+    <value>堵塞</value>
+  </data>
+  <data name="Blue" xml:space="preserve">
+    <value>藍色的</value>
+  </data>
+  <data name="Bluetooth" xml:space="preserve">
+    <value>蓝牙</value>
+  </data>
+  <data name="Blur" xml:space="preserve">
+    <value>模糊</value>
+  </data>
+  <data name="Both" xml:space="preserve">
+    <value>兩個都</value>
+  </data>
+  <data name="Bottom" xml:space="preserve">
+    <value>底部</value>
+  </data>
+  <data name="Browse" xml:space="preserve">
+    <value>瀏覽</value>
+  </data>
+  <data name="BrowseFile" xml:space="preserve">
+    <value>瀏覽檔案</value>
+  </data>
+  <data name="BrowseFileOrFolder" xml:space="preserve">
+    <value>瀏覽檔案或資料夾</value>
+  </data>
+  <data name="BrowseFiles" xml:space="preserve">
+    <value>瀏覽多個檔案</value>
+  </data>
+  <data name="BrowseFilesOrFolder" xml:space="preserve">
+    <value>瀏覽多個檔案或資料夾</value>
+  </data>
+  <data name="BrowseFolder" xml:space="preserve">
+    <value>瀏覽資料夾</value>
+  </data>
+  <data name="BulkActions" xml:space="preserve">
+    <value>批量操作</value>
+  </data>
+  <data name="Buy" xml:space="preserve">
+    <value>買</value>
+  </data>
+  <data name="BuyNow" xml:space="preserve">
+    <value>立即購買</value>
+  </data>
+  <data name="CDRom" xml:space="preserve">
+    <value>光驱</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="CancelSubscription" xml:space="preserve">
+    <value>取消訂閱</value>
+  </data>
+  <data name="CannotBeUndone" xml:space="preserve">
+    <value>此操作無法撤銷</value>
+  </data>
+  <data name="CapacityUsage" xml:space="preserve">
+    <value>容量使用情況</value>
+  </data>
+  <data name="Capture" xml:space="preserve">
+    <value>捕獲</value>
+  </data>
+  <data name="CellcularData" xml:space="preserve">
+    <value>蜂窝数据</value>
+  </data>
+  <data name="ChangeFormat" xml:space="preserve">
+    <value>更改格式</value>
+  </data>
+  <data name="ChangeFormatDesc" xml:space="preserve">
+    <value>格式化此 USB 裝置將永久刪除所有儲存的資料。
+在繼續操作前，請確保已備份所有重要檔案。</value>
+  </data>
+  <data name="Clean" xml:space="preserve">
+    <value>清理</value>
+  </data>
+  <data name="CleanAll" xml:space="preserve">
+    <value>全部清理</value>
+  </data>
+  <data name="CleanEmptyFolder" xml:space="preserve">
+    <value>清理空資料夾</value>
+  </data>
+  <data name="CleanSelected" xml:space="preserve">
+    <value>清除所选</value>
+  </data>
+  <data name="CleanWarningDesc2" xml:space="preserve">
+    <value>「此操作將僅針對所選磁碟區執行徹底的磁區級抹除。為了確保資料完全無法復原，系統將對儲存晶片進行深度覆寫。此實體硬碟上的其他磁碟區將完全不受影響。目前位於該特定磁碟區上的每一個檔案和資料痕跡都將被永久且無法復原 地抹除。在繼續操作之前，請確保您已備份該磁碟區中的所有重要資料。此操作執行後將無法復原。」</value>
+  </data>
+  <data name="Clear" xml:space="preserve">
+    <value>清除</value>
+  </data>
+  <data name="ClearAll" xml:space="preserve">
+    <value>全部清除</value>
+  </data>
+  <data name="ClearItemList" xml:space="preserve">
+    <value>清除物品清單</value>
+  </data>
+  <data name="ClearMissingItems" xml:space="preserve">
+    <value>清除遺失的物品嗎</value>
+  </data>
+  <data name="ClearSelectedItems" xml:space="preserve">
+    <value>清除所選項目</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>關閉</value>
+  </data>
+  <data name="Closing" xml:space="preserve">
+    <value>閉幕式</value>
+  </data>
+  <data name="Collection" xml:space="preserve">
+    <value>收藏</value>
+  </data>
+  <data name="CollectionPlaceholder" xml:space="preserve">
+    <value>项目文档、车载音乐…</value>
+  </data>
+  <data name="Collections" xml:space="preserve">
+    <value>收藏夹</value>
+  </data>
+  <data name="Color" xml:space="preserve">
+    <value>顏色</value>
+  </data>
+  <data name="Colors" xml:space="preserve">
+    <value>顏色</value>
+  </data>
+  <data name="CompanyFullName" xml:space="preserve">
+    <value>Larige 有限公司</value>
+  </data>
+  <data name="CompanyName" xml:space="preserve">
+    <value>Larige</value>
+  </data>
+  <data name="ComparePlans" xml:space="preserve">
+    <value>比較方案</value>
+  </data>
+  <data name="Compress" xml:space="preserve">
+    <value>壓縮</value>
+  </data>
+  <data name="CompressAll" xml:space="preserve">
+    <value>全部壓縮</value>
+  </data>
+  <data name="Configurations" xml:space="preserve">
+    <value>配置</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>確認密碼</value>
+  </data>
+  <data name="ConfirmPermanentlyDelete" xml:space="preserve">
+    <value>你想删除这个文件吗？</value>
+  </data>
+  <data name="ConnectWithUsOnTwitter" xml:space="preserve">
+    <value>在 Twitter 上與我們聯繫</value>
+  </data>
+  <data name="ConnectWithUsOnTwitterDescription" xml:space="preserve">
+    <value>留下回饋，接收新功能通知。</value>
+  </data>
+  <data name="Convert" xml:space="preserve">
+    <value>轉換</value>
+  </data>
+  <data name="ConvertAll" xml:space="preserve">
+    <value>全部轉換</value>
+  </data>
+  <data name="ConvertTo" xml:space="preserve">
+    <value>轉換成</value>
+  </data>
+  <data name="Copied" xml:space="preserve">
+    <value>已複製</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>複製</value>
+  </data>
+  <data name="CopyLink" xml:space="preserve">
+    <value>复制链接</value>
+  </data>
+  <data name="CopyPCToUSBs" xml:space="preserve">
+    <value>從電腦到 USB</value>
+  </data>
+  <data name="CopySelected" xml:space="preserve">
+    <value>複製選取的</value>
+  </data>
+  <data name="CopyTo" xml:space="preserve">
+    <value>复制到</value>
+  </data>
+  <data name="CopyUSBsToPC" xml:space="preserve">
+    <value>從 USB 到電腦</value>
+  </data>
+  <data name="CreateNew" xml:space="preserve">
+    <value>新建</value>
+  </data>
+  <data name="CreationTime" xml:space="preserve">
+    <value>创建时间</value>
+  </data>
+  <data name="Credit" xml:space="preserve">
+    <value>版權所有 ©2021-{0} {1}。 版權所有。</value>
+  </data>
+  <data name="Critical" xml:space="preserve">
+    <value>严重风险</value>
+  </data>
+  <data name="Crop" xml:space="preserve">
+    <value>莊稼</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>風俗</value>
+  </data>
+  <data name="Customization" xml:space="preserve">
+    <value>客製化</value>
+  </data>
+  <data name="Customize" xml:space="preserve">
+    <value>客製化</value>
+  </data>
+  <data name="Darkness" xml:space="preserve">
+    <value>黑暗</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>儀表板</value>
+  </data>
+  <data name="DateCreated" xml:space="preserve">
+    <value>建立日期</value>
+  </data>
+  <data name="DateModified" xml:space="preserve">
+    <value>修改日期</value>
+  </data>
+  <data name="Day" xml:space="preserve">
+    <value>天</value>
+  </data>
+  <data name="Days" xml:space="preserve">
+    <value>天</value>
+  </data>
+  <data name="Deactivate" xml:space="preserve">
+    <value>停用</value>
+  </data>
+  <data name="DeactivateAll" xml:space="preserve">
+    <value>全部停用</value>
+  </data>
+  <data name="DeepCleanse" xml:space="preserve">
+    <value>深度清理</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>預設</value>
+  </data>
+  <data name="Degraded" xml:space="preserve">
+    <value>健康度低</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>刪除</value>
+  </data>
+  <data name="DeleteAll" xml:space="preserve">
+    <value>刪除所有</value>
+  </data>
+  <data name="DeleteEmptyFolders" xml:space="preserve">
+    <value>删除空文件夹</value>
+  </data>
+  <data name="DeleteEmptyFoldersDesc" xml:space="preserve">
+    <value>此操作將刪除磁碟機 {0} 內的所有空資料夾</value>
+  </data>
+  <data name="DeleteEmptyFoldersTitle" xml:space="preserve">
+    <value>是否要刪除磁碟區 {0} 中的空資料夾？</value>
+  </data>
+  <data name="DeleteSelected" xml:space="preserve">
+    <value>刪除所選</value>
+  </data>
+  <data name="Descending" xml:space="preserve">
+    <value>降序</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>描述</value>
+  </data>
+  <data name="Deselect" xml:space="preserve">
+    <value>取消選擇</value>
+  </data>
+  <data name="DeselectAll" xml:space="preserve">
+    <value>取消全選</value>
+  </data>
+  <data name="Detail" xml:space="preserve">
+    <value>詳細</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>详情</value>
+  </data>
+  <data name="Difference" xml:space="preserve">
+    <value>不同之處</value>
+  </data>
+  <data name="Dimension" xml:space="preserve">
+    <value>方面</value>
+  </data>
+  <data name="Disable" xml:space="preserve">
+    <value>停用</value>
+  </data>
+  <data name="DisableAll" xml:space="preserve">
+    <value>停用所有</value>
+  </data>
+  <data name="DiscoverMoreApps" xml:space="preserve">
+    <value>發現更多應用</value>
+  </data>
+  <data name="DiscoverMoreAppsDescription" xml:space="preserve">
+    <value>取得更多有用的 Windows 應用程式。</value>
+  </data>
+  <data name="DiscoverMoreUsefulApps" xml:space="preserve">
+    <value>發現更多好用的應用</value>
+  </data>
+  <data name="Disk" xml:space="preserve">
+    <value>磁盘</value>
+  </data>
+  <data name="DiskCaption" xml:space="preserve">
+    <value>磁碟標題</value>
+  </data>
+  <data name="DiskInformation" xml:space="preserve">
+    <value>磁盘信息</value>
+  </data>
+  <data name="DiskSN" xml:space="preserve">
+    <value>磁盘 SN</value>
+  </data>
+  <data name="DiskSerialNumber" xml:space="preserve">
+    <value>磁盘序列号</value>
+  </data>
+  <data name="Disks" xml:space="preserve">
+    <value>磁盘</value>
+  </data>
+  <data name="DoNothing" xml:space="preserve">
+    <value>沒做什麼</value>
+  </data>
+  <data name="Done" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>下載</value>
+  </data>
+  <data name="Drive" xml:space="preserve">
+    <value>硬碟</value>
+  </data>
+  <data name="Drives" xml:space="preserve">
+    <value>硬碟</value>
+  </data>
+  <data name="DropFilesOrFoldersToCopy" xml:space="preserve">
+    <value>拖 thả 文件 hoặc 文件夹 即可复制</value>
+  </data>
+  <data name="DuplicateFileFinder" xml:space="preserve">
+    <value>重複檔案掃描</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>期間</value>
+  </data>
+  <data name="ETAOutputSize" xml:space="preserve">
+    <value>预计输出大小</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>编辑</value>
+  </data>
+  <data name="Eink" xml:space="preserve">
+    <value>E-ink</value>
+  </data>
+  <data name="Eject" xml:space="preserve">
+    <value>彈出</value>
+  </data>
+  <data name="EjectAll" xml:space="preserve">
+    <value>全部弹出</value>
+  </data>
+  <data name="EjectSelected" xml:space="preserve">
+    <value>彈出所選</value>
+  </data>
+  <data name="Empty" xml:space="preserve">
+    <value>空白</value>
+  </data>
+  <data name="EmptyDriveDesc" xml:space="preserve">
+    <value>此操作將刪除磁碟機 {0} 內的所有檔案和資料夾</value>
+  </data>
+  <data name="EmptyDriveTitle" xml:space="preserve">
+    <value>是否要清空磁碟機 {0} ？</value>
+  </data>
+  <data name="EmptySelected" xml:space="preserve">
+    <value>清空所選項目</value>
+  </data>
+  <data name="Enable" xml:space="preserve">
+    <value>使能夠</value>
+  </data>
+  <data name="EnableAll" xml:space="preserve">
+    <value>全部啟用</value>
+  </data>
+  <data name="EnableHardwareAcceleration" xml:space="preserve">
+    <value>啟用硬體加速</value>
+  </data>
+  <data name="Encrypt" xml:space="preserve">
+    <value>加密</value>
+  </data>
+  <data name="EncryptAll" xml:space="preserve">
+    <value>全部加密</value>
+  </data>
+  <data name="EncryptFilesAndFolders" xml:space="preserve">
+    <value>加密文件和文件夹</value>
+  </data>
+  <data name="Encrypted" xml:space="preserve">
+    <value>加密</value>
+  </data>
+  <data name="EncryptionMode" xml:space="preserve">
+    <value>支持加密模式</value>
+  </data>
+  <data name="End" xml:space="preserve">
+    <value>結尾</value>
+  </data>
+  <data name="Entry" xml:space="preserve">
+    <value>入口</value>
+  </data>
+  <data name="Every" xml:space="preserve">
+    <value>每一個</value>
+  </data>
+  <data name="Exception_EmptyDrive" xml:space="preserve">
+    <value>此磁碟區為空</value>
+  </data>
+  <data name="Exception_NotEnoughDiskSpace" xml:space="preserve">
+    <value>磁盘空间不足，请释放系统驱动器以进行处理</value>
+  </data>
+  <data name="Exception_VolumeAlreadyLocked" xml:space="preserve">
+    <value>該卷已被保護。</value>
+  </data>
+  <data name="Exception_VolumeNotLocked" xml:space="preserve">
+    <value>該卷未鎖定。</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>出口</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>已到期</value>
+  </data>
+  <data name="ExplainExFAT" xml:space="preserve">
+    <value>exFAT (跨平台桥梁)</value>
+  </data>
+  <data name="ExplainExFATDesc" xml:space="preserve">
+    <value>• 兼容性: Windows, macOS, Linux, Android (新版本)。
+• 专用设备: 数码相机、摄像机、智能手机 (通过 OTG)。
+• 优点: 无文件大小限制，Mac 与 Windows 之间具有极佳的兼容性。</value>
+  </data>
+  <data name="ExplainFAT32" xml:space="preserve">
+    <value>FAT32 (最大兼容性)</value>
+  </data>
+  <data name="ExplainFAT32Desc" xml:space="preserve">
+    <value>• 兼容性: Windows, macOS, Linux, Android, ChromeOS.
+• 专用设备 (嵌入式系统): 电视、音箱 (车载音响、便携音箱)、游戏机、投影仪、打印机。
+• 限制: 无法保存大于 4GB 的文件。</value>
+  </data>
+  <data name="ExplainNTFS" xml:space="preserve">
+    <value>NTFS (Windows 优化)</value>
+  </data>
+  <data name="ExplainNTFSDesc" xml:space="preserve">
+    <value>• 兼容性: Windows (台式机/笔记本)、Linux (读/写)、Xbox。
+• 限制: macOS 仅限读取 (Read-only)，无法写入数据。
+• 优点: 无文件大小限制，数据安全性高。</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>出口</value>
+  </data>
+  <data name="Extension" xml:space="preserve">
+    <value>擴大</value>
+  </data>
+  <data name="ExternalDisk" xml:space="preserve">
+    <value>外置硬盘</value>
+  </data>
+  <data name="FM" xml:space="preserve">
+    <value>FM</value>
+  </data>
+  <data name="FMRadio" xml:space="preserve">
+    <value>调频广播</value>
+  </data>
+  <data name="FailedToCreateDirectory" xml:space="preserve">
+    <value>建立目錄失敗</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="FileInfo" xml:space="preserve">
+    <value>文件訊息</value>
+  </data>
+  <data name="FileOrFolderDoesNotExist" xml:space="preserve">
+    <value>文件或資料夾不存在</value>
+  </data>
+  <data name="FileSize" xml:space="preserve">
+    <value>文件大小</value>
+  </data>
+  <data name="FileSystem" xml:space="preserve">
+    <value>文件系统</value>
+  </data>
+  <data name="FileType" xml:space="preserve">
+    <value>文件類型</value>
+  </data>
+  <data name="Files" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="FirmwareVersion" xml:space="preserve">
+    <value>韌體版本</value>
+  </data>
+  <data name="Fix" xml:space="preserve">
+    <value>修复</value>
+  </data>
+  <data name="Flip" xml:space="preserve">
+    <value>翻動</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>資料夾</value>
+  </data>
+  <data name="FolderInfo" xml:space="preserve">
+    <value>資料夾訊息</value>
+  </data>
+  <data name="Folders" xml:space="preserve">
+    <value>資料夾</value>
+  </data>
+  <data name="Follow" xml:space="preserve">
+    <value>跟隨</value>
+  </data>
+  <data name="FollowUsOn" xml:space="preserve">
+    <value>在 {0} 上關注我們</value>
+  </data>
+  <data name="FollowUsOnDescription" xml:space="preserve">
+    <value>更新有關此應用程式的資訊、特別優惠、請求功能並了解有關我們的更多資訊。</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>格式化</value>
+  </data>
+  <data name="Frame" xml:space="preserve">
+    <value>框架</value>
+  </data>
+  <data name="Frames" xml:space="preserve">
+    <value>鏡框</value>
+  </data>
+  <data name="Free" xml:space="preserve">
+    <value>自由的</value>
+  </data>
+  <data name="FreeSpaceOnTotalSpace" xml:space="preserve">
+    <value>{0} 免於 {1}</value>
+  </data>
+  <data name="FreeTrial" xml:space="preserve">
+    <value>免費試用</value>
+  </data>
+  <data name="From" xml:space="preserve">
+    <value>從</value>
+  </data>
+  <data name="FullLicense" xml:space="preserve">
+    <value>完整授權</value>
+  </data>
+  <data name="Gallery" xml:space="preserve">
+    <value>畫廊</value>
+  </data>
+  <data name="GetIt" xml:space="preserve">
+    <value>得到它</value>
+  </data>
+  <data name="Grayscale" xml:space="preserve">
+    <value>灰階</value>
+  </data>
+  <data name="GrayscaleF" xml:space="preserve">
+    <value>灰階</value>
+  </data>
+  <data name="Green" xml:space="preserve">
+    <value>綠色的</value>
+  </data>
+  <data name="H" xml:space="preserve">
+    <value>H</value>
+  </data>
+  <data name="Healthy" xml:space="preserve">
+    <value>运行良好</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>高度</value>
+  </data>
+  <data name="HelpAndSupport" xml:space="preserve">
+    <value>幫助支持</value>
+  </data>
+  <data name="HelpAndSupportDescription" xml:space="preserve">
+    <value>您可以使用下面的表格來聯絡、報告錯誤和請求功能。</value>
+  </data>
+  <data name="Hidden" xml:space="preserve">
+    <value>隱藏</value>
+  </data>
+  <data name="HiddenAndEncrypted" xml:space="preserve">
+    <value>隱藏且加密</value>
+  </data>
+  <data name="Hide" xml:space="preserve">
+    <value>隐藏</value>
+  </data>
+  <data name="HideAndEncryptFilesAndFolders" xml:space="preserve">
+    <value>隐藏 + 加密文件和文件夹</value>
+  </data>
+  <data name="HideFilesAndFolders" xml:space="preserve">
+    <value>隐藏文件和文件夹</value>
+  </data>
+  <data name="HorizontalFlip" xml:space="preserve">
+    <value>水平翻轉</value>
+  </data>
+  <data name="Hour" xml:space="preserve">
+    <value>小時</value>
+  </data>
+  <data name="Hours" xml:space="preserve">
+    <value>小時</value>
+  </data>
+  <data name="HowToUse" xml:space="preserve">
+    <value>如何使用</value>
+  </data>
+  <data name="Ignore" xml:space="preserve">
+    <value>忽略</value>
+  </data>
+  <data name="Image" xml:space="preserve">
+    <value>影像</value>
+  </data>
+  <data name="Image_Contain" xml:space="preserve">
+    <value>包含</value>
+  </data>
+  <data name="Image_Cover" xml:space="preserve">
+    <value>覆蓋</value>
+  </data>
+  <data name="Image_Fill" xml:space="preserve">
+    <value>充滿</value>
+  </data>
+  <data name="Image_FixedHeight" xml:space="preserve">
+    <value>固定高度</value>
+  </data>
+  <data name="Image_FixedWidth" xml:space="preserve">
+    <value>固定寬度</value>
+  </data>
+  <data name="Image_FloydSteinberg" xml:space="preserve">
+    <value>佛洛伊德-斯坦伯格</value>
+  </data>
+  <data name="Image_Graph" xml:space="preserve">
+    <value>圖形</value>
+  </data>
+  <data name="Image_Interlaced" xml:space="preserve">
+    <value>隔行掃描</value>
+  </data>
+  <data name="Image_Lossless" xml:space="preserve">
+    <value>無損</value>
+  </data>
+  <data name="Image_Lossy" xml:space="preserve">
+    <value>有損</value>
+  </data>
+  <data name="Image_MaxHeight" xml:space="preserve">
+    <value>最大高度</value>
+  </data>
+  <data name="Image_MaxWidth" xml:space="preserve">
+    <value>最大寬度</value>
+  </data>
+  <data name="Image_MinHeight" xml:space="preserve">
+    <value>最小高度</value>
+  </data>
+  <data name="Image_MinWidth" xml:space="preserve">
+    <value>最小寬度</value>
+  </data>
+  <data name="Image_MissingEspLib" xml:space="preserve">
+    <value>需要額外的庫</value>
+  </data>
+  <data name="Image_MissingEspLibDesc" xml:space="preserve">
+    <value>處理 .esp 格式。 請下載並安裝該庫並重新啟動應用程式。</value>
+  </data>
+  <data name="Image_Percentage" xml:space="preserve">
+    <value>百分比</value>
+  </data>
+  <data name="Image_Photo" xml:space="preserve">
+    <value>照片</value>
+  </data>
+  <data name="Image_Picture" xml:space="preserve">
+    <value>圖片</value>
+  </data>
+  <data name="Image_Progressive" xml:space="preserve">
+    <value>進步</value>
+  </data>
+  <data name="Image_PseudoRandom" xml:space="preserve">
+    <value>偽隨機</value>
+  </data>
+  <data name="Image_RemoveAllMetadata" xml:space="preserve">
+    <value>刪除所有元數據</value>
+  </data>
+  <data name="Image_RemoveExifMetadata" xml:space="preserve">
+    <value>刪除 EXIF 元數據</value>
+  </data>
+  <data name="Image_RemoveIptcMetadata" xml:space="preserve">
+    <value>刪除 IPTC 元數據</value>
+  </data>
+  <data name="Image_RemoveXmpMetadata" xml:space="preserve">
+    <value>刪除 XMP 元數據</value>
+  </data>
+  <data name="Image_Riemersma" xml:space="preserve">
+    <value>裡默斯瑪</value>
+  </data>
+  <data name="Image_SameAsInput" xml:space="preserve">
+    <value>與輸入相同</value>
+  </data>
+  <data name="Image_SegmentSmooth" xml:space="preserve">
+    <value>段光滑</value>
+  </data>
+  <data name="Image_Simple" xml:space="preserve">
+    <value>Simple</value>
+  </data>
+  <data name="Image_Strong" xml:space="preserve">
+    <value>Strong</value>
+  </data>
+  <data name="Image_UseCamera" xml:space="preserve">
+    <value>使用相機</value>
+  </data>
+  <data name="Images" xml:space="preserve">
+    <value>圖片</value>
+  </data>
+  <data name="Import" xml:space="preserve">
+    <value>進口</value>
+  </data>
+  <data name="InAppPurchases" xml:space="preserve">
+    <value>應用程式內購買</value>
+  </data>
+  <data name="IncorrectPassword" xml:space="preserve">
+    <value>密碼錯誤</value>
+  </data>
+  <data name="Increase" xml:space="preserve">
+    <value>增加</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>資訊</value>
+  </data>
+  <data name="Info_AdditionalFilesOrFolders" xml:space="preserve">
+    <value>附加文件与文件夹</value>
+  </data>
+  <data name="Info_FileSystem" xml:space="preserve">
+    <value>文件系统</value>
+  </data>
+  <data name="Info_HardwareAcceleration" xml:space="preserve">
+    <value>硬體加速</value>
+  </data>
+  <data name="Info_HardwareAccelerationDesc" xml:space="preserve">
+    <value>開啟硬體加速可以提高電池壽命、效能和反應能力。 硬體加速將某些任務從 CPU 卸載到 GPU 或任何其他可以更有效地完成任務的專用硬件，從而實現更快的處理時間和更持久的電池。</value>
+  </data>
+  <data name="Info_ImageFitType" xml:space="preserve">
+    <value>圖像適配類型</value>
+  </data>
+  <data name="Info_ImageFitTypeDesc" xml:space="preserve">
+    <value>允許在文件中嵌入多種尺寸並設定如何調整圖像大小以適合圖像容器：
+• 包含：縮放影像以保持其縱橫比，同時適合影像的內容框。 整個物件填充盒子，同時保持其縱橫比。
+• 封面：調整影像大小以保持其縱橫比，同時填滿影像的整個內容框。 如果物件的長寬比與其框架的長寬比不匹配，則該物件將被剪裁以適合。
+• 填滿：調整影像大小以填滿影像的內容框。 整個圖像將完全填滿該框。 如果影像的長寬比與其框的長寬比不匹配，則影像將被拉伸以適合。</value>
+  </data>
+  <data name="Info_Interlaced" xml:space="preserve">
+    <value>隔行掃描</value>
+  </data>
+  <data name="Info_InterlacedDesc" xml:space="preserve">
+    <value>選擇壓縮和顯示影像的方式：
+• 非隔行掃描：影像將從上到下逐行載入和顯示。
+• 隔行掃描：影像從奇數行載入並顯示在奇數行上，然後繼續載入並在偶數行上顯示。</value>
+  </data>
+  <data name="Info_InterlacedProgressive" xml:space="preserve">
+    <value>隔行 PNG 和逐行 JPEG</value>
+  </data>
+  <data name="Info_InterlacedProgressiveDesc" xml:space="preserve">
+    <value>交錯 (PNG)
+• 非隔行PNG：圖片將從上到下逐行載入並顯示。
+• Interlaced PNG：圖像從奇數行載入並顯示在奇數行上，然後繼續載入並顯示在偶數行上。
+逐行掃描 (JPEG)
+• 基線JPEG：由上至下。
+• 漸進式JPEG：從模糊到清晰。 這對於透過慢速連接下載時顯示的大圖像來說是理想的選擇，允許在僅接收部分資料後進行合理的預覽。</value>
+  </data>
+  <data name="Info_Next" xml:space="preserve">
+    <value>下一步</value>
+  </data>
+  <data name="Info_Progressive" xml:space="preserve">
+    <value>進步</value>
+  </data>
+  <data name="Info_ProgressiveDesc" xml:space="preserve">
+    <value>選擇壓縮和顯示影像的方式：
+• 基線：由上至下。
+• 漸進式：從模糊到清晰。 這對於透過慢速連接下載時顯示的大圖像來說是理想的選擇，允許在僅接收部分資料後進行合理的預覽。</value>
+  </data>
+  <data name="Info_Quality" xml:space="preserve">
+    <value>品質</value>
+  </data>
+  <data name="Info_QualityDesc" xml:space="preserve">
+    <value>品質越高，檔案大小越大，反之亦然。</value>
+  </data>
+  <data name="Info_Sync" xml:space="preserve">
+    <value>同步</value>
+  </data>
+  <data name="Info_SyncDesc" xml:space="preserve">
+    <value>來源 USB 中的資料將複製到目標 USB 隨身碟。</value>
+  </data>
+  <data name="Info_WhyPassword" xml:space="preserve">
+    <value>輸入密碼以處理清單中鎖定的磁碟機。如果鎖定的磁碟機需要不同的密碼，則需要在當前處理完成後一次輸入一個密碼。未鎖定的磁碟機將在沒有密碼的情況下繼續。</value>
+  </data>
+  <data name="Initialize" xml:space="preserve">
+    <value>初始化</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>輸入</value>
+  </data>
+  <data name="InsertDriveMessage" xml:space="preserve">
+    <value>請將USB閃存驅動器插入計算機以繼續</value>
+  </data>
+  <data name="InstallDate" xml:space="preserve">
+    <value>安裝日期</value>
+  </data>
+  <data name="InstallIconMakerStudioText" xml:space="preserve">
+    <value>使用 Icon Maker Studio 创建 .ico 图标文件。
+
+安装 Icon Maker Studio 后，您可以使用高级功能创建图标，例如裁剪图片、为每种尺寸设置不同的图像等。
+
+Icon Maker Studio 已在 Microsoft Store 上架。</value>
+  </data>
+  <data name="InstallPhototypeText" xml:space="preserve">
+    <value>免費使用 Phototype 查看此圖片 {0}。
+
+安裝 Phototype 後，您可以查看任何格式的映像。
+
+Phototype 可在 Microsoft Store 上購買。</value>
+  </data>
+  <data name="InstallPlayerText" xml:space="preserve">
+    <value>與 {1} 位玩家免費玩 {0}。
+
+安裝{1}後，您可以播放任何格式的影片、音訊。
+
+{1} 可在 Microsoft Store 上購買。</value>
+  </data>
+  <data name="InstallPlaylistText" xml:space="preserve">
+    <value>使用 Play-list 免費玩{0}。
+
+安裝 Play-list 後，您可以播放任何格式的影片、音訊。
+
+Play-list 可在 Microsoft Store 上購買。</value>
+  </data>
+  <data name="InstallViewerText" xml:space="preserve">
+    <value>「免費使用 {1} 查看此圖片 {0}。
+
+安裝 {1} 後，您可以查看任何格式的圖片。
+
+{1} 可在 Microsoft Store 上購買。 」</value>
+  </data>
+  <data name="InstalledDate" xml:space="preserve">
+    <value>安裝日期</value>
+  </data>
+  <data name="Interface" xml:space="preserve">
+    <value>介面</value>
+  </data>
+  <data name="InvalidEmailAddress" xml:space="preserve">
+    <value>無效的郵件地址。</value>
+  </data>
+  <data name="Item" xml:space="preserve">
+    <value>物品</value>
+  </data>
+  <data name="Items" xml:space="preserve">
+    <value>專案</value>
+  </data>
+  <data name="KeepPcAwakeWhileProcessing" xml:space="preserve">
+    <value>處理時保持 PC 處於喚醒狀態</value>
+  </data>
+  <data name="Keyboard" xml:space="preserve">
+    <value>鍵盤</value>
+  </data>
+  <data name="Label" xml:space="preserve">
+    <value>標籤</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>語言</value>
+  </data>
+  <data name="LanguageDeDe" xml:space="preserve">
+    <value>Deutsch</value>
+  </data>
+  <data name="LanguageEnUs" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="LanguageEsEs" xml:space="preserve">
+    <value>Español</value>
+  </data>
+  <data name="LanguageFrFr" xml:space="preserve">
+    <value>Français</value>
+  </data>
+  <data name="LanguageItIt" xml:space="preserve">
+    <value>Italiano</value>
+  </data>
+  <data name="LanguageJaJp" xml:space="preserve">
+    <value>日本</value>
+  </data>
+  <data name="LanguageKoKr" xml:space="preserve">
+    <value>한국인</value>
+  </data>
+  <data name="LanguagePtBr" xml:space="preserve">
+    <value>Português</value>
+  </data>
+  <data name="LanguageSetting" xml:space="preserve">
+    <value>語言設定</value>
+  </data>
+  <data name="LanguageUsingSystemSetting" xml:space="preserve">
+    <value>使用系統設定</value>
+  </data>
+  <data name="LanguageViVn" xml:space="preserve">
+    <value>Tiếng Việt</value>
+  </data>
+  <data name="LanguageZhHant" xml:space="preserve">
+    <value>中文</value>
+  </data>
+  <data name="Last" xml:space="preserve">
+    <value>最後的</value>
+  </data>
+  <data name="LastWriteTime" xml:space="preserve">
+    <value>上次写入时间</value>
+  </data>
+  <data name="Later" xml:space="preserve">
+    <value>之後</value>
+  </data>
+  <data name="LearnMore" xml:space="preserve">
+    <value>了解更多</value>
+  </data>
+  <data name="Left" xml:space="preserve">
+    <value>左邊</value>
+  </data>
+  <data name="Legal" xml:space="preserve">
+    <value>法律信息</value>
+  </data>
+  <data name="Library" xml:space="preserve">
+    <value>圖書館</value>
+  </data>
+  <data name="LicensingInformation" xml:space="preserve">
+    <value>許可資訊</value>
+  </data>
+  <data name="Limit" xml:space="preserve">
+    <value>限制</value>
+  </data>
+  <data name="List" xml:space="preserve">
+    <value>列表</value>
+  </data>
+  <data name="Load" xml:space="preserve">
+    <value>載入</value>
+  </data>
+  <data name="LoadCorruptedFile" xml:space="preserve">
+    <value>您嘗試開啟的檔案不受支援或已損壞，請使用其他格式重試</value>
+  </data>
+  <data name="LoadCorruptedSomeFiles" xml:space="preserve">
+    <value>某些檔案或資料夾已損壞且無法開啟</value>
+  </data>
+  <data name="LocalDisk" xml:space="preserve">
+    <value>本地磁盘</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>地點</value>
+  </data>
+  <data name="Lock" xml:space="preserve">
+    <value>锁定</value>
+  </data>
+  <data name="LockDrives" xml:space="preserve">
+    <value>锁定驱动器</value>
+  </data>
+  <data name="LockScreen" xml:space="preserve">
+    <value>鎖定畫面</value>
+  </data>
+  <data name="LockSelected" xml:space="preserve">
+    <value>鎖定所選</value>
+  </data>
+  <data name="MakeDefault" xml:space="preserve">
+    <value>使預設</value>
+  </data>
+  <data name="Media" xml:space="preserve">
+    <value>媒體</value>
+  </data>
+  <data name="Media_Album" xml:space="preserve">
+    <value>專輯</value>
+  </data>
+  <data name="Media_Artists" xml:space="preserve">
+    <value>藝術家</value>
+  </data>
+  <data name="Media_AudioBitrate" xml:space="preserve">
+    <value>Audio bitrate</value>
+  </data>
+  <data name="Media_AudioChannel" xml:space="preserve">
+    <value>Audio channel</value>
+  </data>
+  <data name="Media_AudioCodec" xml:space="preserve">
+    <value>Audio codec</value>
+  </data>
+  <data name="Media_FrameRate" xml:space="preserve">
+    <value>Frame rate</value>
+  </data>
+  <data name="Media_Genre" xml:space="preserve">
+    <value>類型</value>
+  </data>
+  <data name="Media_SampleRate" xml:space="preserve">
+    <value>Sample rate</value>
+  </data>
+  <data name="Media_VideoBitrate" xml:space="preserve">
+    <value>Video bitrate</value>
+  </data>
+  <data name="Media_VideoCodec" xml:space="preserve">
+    <value>Video codec</value>
+  </data>
+  <data name="MimeType" xml:space="preserve">
+    <value>MIME類型</value>
+  </data>
+  <data name="MinimizeToTrayAtStartup" xml:space="preserve">
+    <value>啟動時最小化到托盤</value>
+  </data>
+  <data name="Minute" xml:space="preserve">
+    <value>分分鐘</value>
+  </data>
+  <data name="Minutes" xml:space="preserve">
+    <value>分分鐘</value>
+  </data>
+  <data name="Missing" xml:space="preserve">
+    <value>遺失的</value>
+  </data>
+  <data name="MissingFile" xml:space="preserve">
+    <value>遺失文件</value>
+  </data>
+  <data name="MissingInformationPleaseCheckAgain" xml:space="preserve">
+    <value>信息不完整，请重新检查</value>
+  </data>
+  <data name="Mix" xml:space="preserve">
+    <value>混合</value>
+  </data>
+  <data name="MobileAPR_FreeSubTitle" xml:space="preserve">
+    <value>免費下載{0}到您的手機上</value>
+  </data>
+  <data name="MobileAPR_SubTitle" xml:space="preserve">
+    <value>為您的手機下載{0}</value>
+  </data>
+  <data name="MobileAPR_Title" xml:space="preserve">
+    <value>{0}（行動版）</value>
+  </data>
+  <data name="MobileBroadband" xml:space="preserve">
+    <value>移动网络</value>
+  </data>
+  <data name="MobileData" xml:space="preserve">
+    <value>移动网络</value>
+  </data>
+  <data name="ModelName" xml:space="preserve">
+    <value>型號名稱</value>
+  </data>
+  <data name="Month" xml:space="preserve">
+    <value>月</value>
+  </data>
+  <data name="Months" xml:space="preserve">
+    <value>幾個月</value>
+  </data>
+  <data name="MoreApps" xml:space="preserve">
+    <value>更多應用程式</value>
+  </data>
+  <data name="MoreAppsDescription" xml:space="preserve">
+    <value>它們會定期更新，因此請務必回來查看。</value>
+  </data>
+  <data name="MoreAppsTitle" xml:space="preserve">
+    <value>獲取我們創建的應用程式</value>
+  </data>
+  <data name="Mouse" xml:space="preserve">
+    <value>老鼠</value>
+  </data>
+  <data name="Multiple" xml:space="preserve">
+    <value>多種的</value>
+  </data>
+  <data name="Mute" xml:space="preserve">
+    <value>沉默的</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>姓名</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>新</value>
+  </data>
+  <data name="NewUpdateAvailable" xml:space="preserve">
+    <value>有新更新可用！</value>
+  </data>
+  <data name="NewUpdateAvailableMessage" xml:space="preserve">
+    <value>请将 {0} 更新至 v{1} 以获取最新功能和错误修复。</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>不</value>
+  </data>
+  <data name="NoAudioStreamFoundMessage" xml:space="preserve">
+    <value>輸入檔中找不到音訊流。</value>
+  </data>
+  <data name="NoDriveSelected" xml:space="preserve">
+    <value>未选择驱动器</value>
+  </data>
+  <data name="NoInformationFound" xml:space="preserve">
+    <value>未找到相關資訊</value>
+  </data>
+  <data name="NoLimit" xml:space="preserve">
+    <value>沒有限制</value>
+  </data>
+  <data name="NoVideoStreamFoundMessage" xml:space="preserve">
+    <value>輸入檔中找不到視訊串流。</value>
+  </data>
+  <data name="NoVolumesFound" xml:space="preserve">
+    <value>未找到分區</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>沒有任何</value>
+  </data>
+  <data name="NormalType" xml:space="preserve">
+    <value>正常</value>
+  </data>
+  <data name="NotFound" xml:space="preserve">
+    <value>未找到</value>
+  </data>
+  <data name="NothingInList" xml:space="preserve">
+    <value>清單中沒有任何內容</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>关</value>
+  </data>
+  <data name="Ok" xml:space="preserve">
+    <value>好的</value>
+  </data>
+  <data name="Okay" xml:space="preserve">
+    <value>好的</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>开</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>打開</value>
+  </data>
+  <data name="OpenAll" xml:space="preserve">
+    <value>全部展开</value>
+  </data>
+  <data name="OpenFile" xml:space="preserve">
+    <value>開啟文件</value>
+  </data>
+  <data name="OpenFileAfterProcessing" xml:space="preserve">
+    <value>處理後開啟文件</value>
+  </data>
+  <data name="OpenFiles" xml:space="preserve">
+    <value>開啟文件</value>
+  </data>
+  <data name="OpenFolder" xml:space="preserve">
+    <value>打開資料夾</value>
+  </data>
+  <data name="OpenFolders" xml:space="preserve">
+    <value>打開資料夾</value>
+  </data>
+  <data name="OpenImage" xml:space="preserve">
+    <value>打开方式</value>
+  </data>
+  <data name="OpenImages" xml:space="preserve">
+    <value>打开方式</value>
+  </data>
+  <data name="OpenLocation" xml:space="preserve">
+    <value>開啟網址…</value>
+  </data>
+  <data name="OpenVideosOrMusic" xml:space="preserve">
+    <value>打開影片或音樂</value>
+  </data>
+  <data name="OpenWithDefaultApp" xml:space="preserve">
+    <value>使用預設應用程式打開</value>
+  </data>
+  <data name="OpenWithOtherApps" xml:space="preserve">
+    <value>用其他應用程式打開</value>
+  </data>
+  <data name="Optimize" xml:space="preserve">
+    <value>优化</value>
+  </data>
+  <data name="OrDragAndDrop" xml:space="preserve">
+    <value>或者拖放</value>
+  </data>
+  <data name="Original" xml:space="preserve">
+    <value>原來的</value>
+  </data>
+  <data name="OriginalF" xml:space="preserve">
+    <value>原來的</value>
+  </data>
+  <data name="OtherSupportMethod" xml:space="preserve">
+    <value>正在尋找其他方式獲得支援？ 您可以發送電子郵件至developer@larige.co</value>
+  </data>
+  <data name="OurWebsite" xml:space="preserve">
+    <value>我們的網站</value>
+  </data>
+  <data name="OurWebsiteDescription" xml:space="preserve">
+    <value>如需了解、聯絡或需要進一步支持，請造訪我們的網站</value>
+  </data>
+  <data name="Output" xml:space="preserve">
+    <value>輸出</value>
+  </data>
+  <data name="OutputFolderMustBeSet" xml:space="preserve">
+    <value>必須設定輸出資料夾</value>
+  </data>
+  <data name="OverwriteExistingFiles" xml:space="preserve">
+    <value>覆蓋現有文件</value>
+  </data>
+  <data name="Partitions" xml:space="preserve">
+    <value>分割區</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>密碼</value>
+  </data>
+  <data name="PasswordAndConfirmationPasswordDoNotMatch" xml:space="preserve">
+    <value>密碼和確認密碼不匹配</value>
+  </data>
+  <data name="PasswordIsIncorrect" xml:space="preserve">
+    <value>密码错误</value>
+  </data>
+  <data name="PasswordIsNotEmpty" xml:space="preserve">
+    <value>密碼不能為空</value>
+  </data>
+  <data name="Paste" xml:space="preserve">
+    <value>粘贴</value>
+  </data>
+  <data name="Pause" xml:space="preserve">
+    <value>暫停</value>
+  </data>
+  <data name="PerformanceDegradation" xml:space="preserve">
+    <value>⚠️ 磁碟區健康度下降</value>
+  </data>
+  <data name="PerformanceDegradationDesc" xml:space="preserve">
+    <value>偵測到此磁碟區存在錯誤。請備份您的資料並執行修復工具，以提升健康狀態並確保資料安全。</value>
+  </data>
+  <data name="PermanentlyDelete" xml:space="preserve">
+    <value>永久刪除</value>
+  </data>
+  <data name="Play" xml:space="preserve">
+    <value>玩</value>
+  </data>
+  <data name="PlayAll" xml:space="preserve">
+    <value>全部播放</value>
+  </data>
+  <data name="PleaseSelectADriveToProcess" xml:space="preserve">
+    <value>请选择至少1个驱动器进行处理</value>
+  </data>
+  <data name="PlusCopy" xml:space="preserve">
+    <value> + 複製</value>
+  </data>
+  <data name="PlusVersion" xml:space="preserve">
+    <value>Plus 版本</value>
+  </data>
+  <data name="Preferences" xml:space="preserve">
+    <value>優先</value>
+  </data>
+  <data name="Premium" xml:space="preserve">
+    <value>優質的</value>
+  </data>
+  <data name="Premium_ActiveAllPremiumFeatures" xml:space="preserve">
+    <value>啟動所有高級功能</value>
+  </data>
+  <data name="Premium_AdvancedFeaturesDesc" xml:space="preserve">
+    <value>徹底釋放儲存空間，清除邏輯錯誤並重建分區表。強制格式化以修復最頑固的設備。</value>
+  </data>
+  <data name="Premium_AdvancedFeaturesTitle" xml:space="preserve">
+    <value>深度救援：Secure Sanitize 與 Force Reconstruct</value>
+  </data>
+  <data name="Premium_AnnuallyBilling" xml:space="preserve">
+    <value>按年計費</value>
+  </data>
+  <data name="Premium_BatchLimitDesc" xml:space="preserve">
+    <value>此专业功能仅限高级版使用。立即升级，即可解锁数据复制、同步、格式化及安全弹出的无限次批量操作。</value>
+  </data>
+  <data name="Premium_BatchLimitTitle" xml:space="preserve">
+    <value>升级以解锁无限批量处理</value>
+  </data>
+  <data name="Premium_BuyOnceUseForever" xml:space="preserve">
+    <value>購買一次，永久使用</value>
+  </data>
+  <data name="Premium_Desc" xml:space="preserve">
+    <value>本試用版本僅適用於 USB 裝置中儲存資料不超過 {0} 的情況。
+若 USB 裝置內的資料超過 {0}，此功能將無法使用。
+如需解除限制並解鎖完整功能，請升級至高級版本。</value>
+  </data>
+  <data name="Premium_HowToCancelSubscription" xml:space="preserve">
+    <value>如何取消訂閱</value>
+  </data>
+  <data name="Premium_LicenseExpired" xml:space="preserve">
+    <value>許可證已過期</value>
+  </data>
+  <data name="Premium_LimitDesc" xml:space="preserve">
+    <value>体验我们的高级版本的USB驱动器的所有功能。试用版仅限于存储{0}或更少数据的驱动器。</value>
+  </data>
+  <data name="Premium_LimitTitle" xml:space="preserve">
+    <value>升级以解锁USB Drive Manager的完整功能</value>
+  </data>
+  <data name="Premium_MonthlyBilling" xml:space="preserve">
+    <value>按月計費</value>
+  </data>
+  <data name="Premium_NoAdsSubtitle1" xml:space="preserve">
+    <value>刪除所有廣告</value>
+  </data>
+  <data name="Premium_NoAdsSubtitle2" xml:space="preserve">
+    <value>只專注於您需要的東西。</value>
+  </data>
+  <data name="Premium_NoAdsTitle" xml:space="preserve">
+    <value>無廣告</value>
+  </data>
+  <data name="Premium_OneTime" xml:space="preserve">
+    <value>一次性計費</value>
+  </data>
+  <data name="Premium_OneTimePayment" xml:space="preserve">
+    <value>一次性付款，無需訂閱</value>
+  </data>
+  <data name="Premium_PlanSubtitle" xml:space="preserve">
+    <value>選擇符合你的短期、中期或長期目標的計劃</value>
+  </data>
+  <data name="Premium_PlanTitle" xml:space="preserve">
+    <value>彈性的定價方案可滿足您的需求</value>
+  </data>
+  <data name="Premium_PremiumFeatures" xml:space="preserve">
+    <value>進階功能</value>
+  </data>
+  <data name="Premium_PurchasePremiumIntro" xml:space="preserve">
+    <value>獲取專屬功能，請訂閱</value>
+  </data>
+  <data name="Premium_QuarterlyBilling" xml:space="preserve">
+    <value>按季度計費</value>
+  </data>
+  <data name="Premium_RestorePurchase" xml:space="preserve">
+    <value>恢復購買</value>
+  </data>
+  <data name="Premium_SemiAnnuallyBilling" xml:space="preserve">
+    <value>每半年計費一次</value>
+  </data>
+  <data name="Premium_Title" xml:space="preserve">
+    <value>試用模式 USB 儲存限制：{0}</value>
+  </data>
+  <data name="PreventDefault" xml:space="preserve">
+    <value>防止違約</value>
+  </data>
+  <data name="Print" xml:space="preserve">
+    <value>列印</value>
+  </data>
+  <data name="PrivacyPolicy" xml:space="preserve">
+    <value>隱私權政策</value>
+  </data>
+  <data name="Pro" xml:space="preserve">
+    <value>專業版</value>
+  </data>
+  <data name="ProEdition" xml:space="preserve">
+    <value>專業版</value>
+  </data>
+  <data name="Properties" xml:space="preserve">
+    <value>特性</value>
+  </data>
+  <data name="Protect" xml:space="preserve">
+    <value>保护</value>
+  </data>
+  <data name="Publisher" xml:space="preserve">
+    <value>出版商</value>
+  </data>
+  <data name="Purchase" xml:space="preserve">
+    <value>購買</value>
+  </data>
+  <data name="PurchaseNow" xml:space="preserve">
+    <value>現在買</value>
+  </data>
+  <data name="Quality" xml:space="preserve">
+    <value>品質</value>
+  </data>
+  <data name="QuickActions" xml:space="preserve">
+    <value>快速操作</value>
+  </data>
+  <data name="QuickFormat" xml:space="preserve">
+    <value>快速格式化</value>
+  </data>
+  <data name="Random" xml:space="preserve">
+    <value>隨機的</value>
+  </data>
+  <data name="RateToUnlock_Note" xml:space="preserve">
+    <value>注意：您可以透過評分 5 顆星來使用完整版，直到刪除此應用程式。 我們可能隨時結束此活動，恕不另行通知。</value>
+  </data>
+  <data name="RateToUnlock_Rate5StartsToUnlock" xml:space="preserve">
+    <value>評價 5 星即可立即解鎖</value>
+  </data>
+  <data name="RateToUnlock_SubTitle" xml:space="preserve">
+    <value>「要立即解鎖完整版本，請給我們 5 星評級並寫一些有趣的內容。
+
+感謝您的支持！”</value>
+  </data>
+  <data name="RateToUnlock_Title" xml:space="preserve">
+    <value>免費解鎖完整版</value>
+  </data>
+  <data name="RateUs" xml:space="preserve">
+    <value>評價我們</value>
+  </data>
+  <data name="Rec601" xml:space="preserve">
+    <value>Rec.601</value>
+  </data>
+  <data name="Rec709" xml:space="preserve">
+    <value>Rec.709</value>
+  </data>
+  <data name="Recent" xml:space="preserve">
+    <value>最近</value>
+  </data>
+  <data name="RecommendedAction" xml:space="preserve">
+    <value>建議操作</value>
+  </data>
+  <data name="Red" xml:space="preserve">
+    <value>紅色的</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>重新整理</value>
+  </data>
+  <data name="Reload" xml:space="preserve">
+    <value>重新載入</value>
+  </data>
+  <data name="RemovableDrive" xml:space="preserve">
+    <value>可移动驱动器</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>消除</value>
+  </data>
+  <data name="RemoveAll" xml:space="preserve">
+    <value>移除所有</value>
+  </data>
+  <data name="RemoveCollection" xml:space="preserve">
+    <value>移除收藏</value>
+  </data>
+  <data name="RemoveCollectionDesc" xml:space="preserve">
+    <value>您确定要移除此收藏吗？此操作仅删除保存的列表，不会删除您的实际文件。</value>
+  </data>
+  <data name="RemoveFromList" xml:space="preserve">
+    <value>從清單中刪除</value>
+  </data>
+  <data name="RemovePermanently" xml:space="preserve">
+    <value>永久刪除</value>
+  </data>
+  <data name="RemoveSelected" xml:space="preserve">
+    <value>刪除選定</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>重命名</value>
+  </data>
+  <data name="RenameCollection" xml:space="preserve">
+    <value>重命名收藏</value>
+  </data>
+  <data name="RenameCollectionDesc" xml:space="preserve">
+    <value>请输入此收藏的新名称。这不会影响其中的文件。</value>
+  </data>
+  <data name="RenameSelected" xml:space="preserve">
+    <value>重新命名所選內容</value>
+  </data>
+  <data name="RenameSelectedVolumes" xml:space="preserve">
+    <value>重新命名選定的磁碟區</value>
+  </data>
+  <data name="RenameVolume" xml:space="preserve">
+    <value>重新命名磁碟區</value>
+  </data>
+  <data name="RenameVolumeTitle" xml:space="preserve">
+    <value>您要重新命名磁碟區 {0} 嗎？</value>
+  </data>
+  <data name="RenameVolumeTitleDesc" xml:space="preserve">
+    <value>此操作將重新命名所有磁碟區 {0}</value>
+  </data>
+  <data name="Replace" xml:space="preserve">
+    <value>代替</value>
+  </data>
+  <data name="Replay" xml:space="preserve">
+    <value>重播</value>
+  </data>
+  <data name="RequireAllInfo" xml:space="preserve">
+    <value>請在表格上提供所有必需的資訊。</value>
+  </data>
+  <data name="Rescue" xml:space="preserve">
+    <value>立即救护</value>
+  </data>
+  <data name="RescueNow" xml:space="preserve">
+    <value>立即救护</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="ResetAdvancedSettingsToDefault" xml:space="preserve">
+    <value>將高級設定重設為預設值？</value>
+  </data>
+  <data name="ResetAllSettingsToDefault" xml:space="preserve">
+    <value>將所有設定重設為預設值？</value>
+  </data>
+  <data name="ResetTimer" xml:space="preserve">
+    <value>重置定時器</value>
+  </data>
+  <data name="Resolution" xml:space="preserve">
+    <value>解決</value>
+  </data>
+  <data name="Restart" xml:space="preserve">
+    <value>重新開始</value>
+  </data>
+  <data name="RestartToApplySettings" xml:space="preserve">
+    <value>重新啟動以套用變更。</value>
+  </data>
+  <data name="Restarting" xml:space="preserve">
+    <value>正在重新啟動</value>
+  </data>
+  <data name="RestorePurchase" xml:space="preserve">
+    <value>恢復購買</value>
+  </data>
+  <data name="Resume" xml:space="preserve">
+    <value>恢復</value>
+  </data>
+  <data name="Retry" xml:space="preserve">
+    <value>重試</value>
+  </data>
+  <data name="RevealInFileExplorer" xml:space="preserve">
+    <value>在檔案總管中顯示</value>
+  </data>
+  <data name="Right" xml:space="preserve">
+    <value>正確的</value>
+  </data>
+  <data name="Run" xml:space="preserve">
+    <value>跑步</value>
+  </data>
+  <data name="RunAll" xml:space="preserve">
+    <value>運行全部</value>
+  </data>
+  <data name="RunAsAdministrator" xml:space="preserve">
+    <value>以管理員身份執行</value>
+  </data>
+  <data name="RunOnSystemStartup" xml:space="preserve">
+    <value>在系統啟動時運行</value>
+  </data>
+  <data name="SN" xml:space="preserve">
+    <value>序號：</value>
+  </data>
+  <data name="SafelyEjectAllUsbs" xml:space="preserve">
+    <value>安全弹出所有USB设备</value>
+  </data>
+  <data name="SameFolderAsInput" xml:space="preserve">
+    <value>與輸入相同的資料夾</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>節省</value>
+  </data>
+  <data name="SaveCollection" xml:space="preserve">
+    <value>保存收藏</value>
+  </data>
+  <data name="SaveCollectionDesc" xml:space="preserve">
+    <value>输入此收藏的名称。您可以在以后的传输中快速重新选择它。</value>
+  </data>
+  <data name="SaveTo" xml:space="preserve">
+    <value>保存到</value>
+  </data>
+  <data name="Saver" xml:space="preserve">
+    <value>保存器</value>
+  </data>
+  <data name="Score" xml:space="preserve">
+    <value>分數</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>搜尋</value>
+  </data>
+  <data name="Second" xml:space="preserve">
+    <value>第二</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>秒數</value>
+  </data>
+  <data name="Secure" xml:space="preserve">
+    <value>加密</value>
+  </data>
+  <data name="SecureMode" xml:space="preserve">
+    <value>安全模式</value>
+  </data>
+  <data name="SecureSelected" xml:space="preserve">
+    <value>加密选定项</value>
+  </data>
+  <data name="Secured" xml:space="preserve">
+    <value>已加密</value>
+  </data>
+  <data name="SecurityConfigurations" xml:space="preserve">
+    <value>安全配置</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>選擇</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>全選</value>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>傳送</value>
+  </data>
+  <data name="SendFailure" xml:space="preserve">
+    <value>嘗試發送您的請求時發生錯誤</value>
+  </data>
+  <data name="SendFailureDescription" xml:space="preserve">
+    <value>請稍後重試或直接發送電子郵件至 {0}</value>
+  </data>
+  <data name="SendSuccess" xml:space="preserve">
+    <value>感謝您的報告</value>
+  </data>
+  <data name="SendSuccessDescription" xml:space="preserve">
+    <value>一旦收到您的回饋，我們將進行調查並儘快回覆您。</value>
+  </data>
+  <data name="Sepia" xml:space="preserve">
+    <value>棕褐色</value>
+  </data>
+  <data name="Sepia1" xml:space="preserve">
+    <value>棕褐色1</value>
+  </data>
+  <data name="Sepia2" xml:space="preserve">
+    <value>棕褐色2</value>
+  </data>
+  <data name="SepiaF" xml:space="preserve">
+    <value>棕褐色</value>
+  </data>
+  <data name="Serial" xml:space="preserve">
+    <value>序列</value>
+  </data>
+  <data name="ServerIsTooBusy" xml:space="preserve">
+    <value>服务器忙，请在1到2分钟后再试。</value>
+  </data>
+  <data name="ServiceWindow_OnlyOneInstantMessage" xml:space="preserve">
+    <value>應用程式的另一個實例正在執行轉換功能。 請在開啟新實例之前停用該實例。</value>
+  </data>
+  <data name="SetTime" xml:space="preserve">
+    <value>設定時間</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Share" xml:space="preserve">
+    <value>分享</value>
+  </data>
+  <data name="ShareValuableIdeas" xml:space="preserve">
+    <value>分享有價值的想法</value>
+  </data>
+  <data name="ShareValuableIdeasDescription" xml:space="preserve">
+    <value>留下您的回饋，我們將付諸行動。</value>
+  </data>
+  <data name="Shutdown" xml:space="preserve">
+    <value>關閉</value>
+  </data>
+  <data name="ShutdownWhenCompleted" xml:space="preserve">
+    <value>完成後關閉</value>
+  </data>
+  <data name="ShuttingDown" xml:space="preserve">
+    <value>關閉中</value>
+  </data>
+  <data name="Single" xml:space="preserve">
+    <value>單身的</value>
+  </data>
+  <data name="Size" xml:space="preserve">
+    <value>尺寸</value>
+  </data>
+  <data name="Sleep" xml:space="preserve">
+    <value>睡覺</value>
+  </data>
+  <data name="Sort" xml:space="preserve">
+    <value>排序</value>
+  </data>
+  <data name="SortA2Z" xml:space="preserve">
+    <value>A-Z</value>
+  </data>
+  <data name="SortLastModified" xml:space="preserve">
+    <value>上一次更改</value>
+  </data>
+  <data name="SortNewest" xml:space="preserve">
+    <value>最新</value>
+  </data>
+  <data name="SortOldest" xml:space="preserve">
+    <value>最旧</value>
+  </data>
+  <data name="SortZ2A" xml:space="preserve">
+    <value>Z-A</value>
+  </data>
+  <data name="Speed" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="Start" xml:space="preserve">
+    <value>開始</value>
+  </data>
+  <data name="StartAppAsMinimized" xml:space="preserve">
+    <value>以最小化方式啟動應用程式</value>
+  </data>
+  <data name="StartWithWindows" xml:space="preserve">
+    <value>從 Windows 開始</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>狀態</value>
+  </data>
+  <data name="Status_Init" xml:space="preserve">
+    <value>初始化</value>
+  </data>
+  <data name="Status_LoadCanceled" xml:space="preserve">
+    <value>載入已取消</value>
+  </data>
+  <data name="Status_LoadFailed" xml:space="preserve">
+    <value>載入失敗</value>
+  </data>
+  <data name="Status_LoadPaused" xml:space="preserve">
+    <value>載入已暫停</value>
+  </data>
+  <data name="Status_LoadPausing" xml:space="preserve">
+    <value>加載暫停</value>
+  </data>
+  <data name="Status_LoadStopped" xml:space="preserve">
+    <value>載入已停止</value>
+  </data>
+  <data name="Status_LoadStopping" xml:space="preserve">
+    <value>載入停止</value>
+  </data>
+  <data name="Status_Loaded" xml:space="preserve">
+    <value>已載入</value>
+  </data>
+  <data name="Status_Loading" xml:space="preserve">
+    <value>載入中</value>
+  </data>
+  <data name="Status_LoadingAll" xml:space="preserve">
+    <value>加載所有</value>
+  </data>
+  <data name="Status_LoadingOne" xml:space="preserve">
+    <value>載入一個</value>
+  </data>
+  <data name="Status_ProcessCanceled" xml:space="preserve">
+    <value>進程已取消</value>
+  </data>
+  <data name="Status_ProcessCanceling" xml:space="preserve">
+    <value>進程取消</value>
+  </data>
+  <data name="Status_ProcessFailed" xml:space="preserve">
+    <value>行程失敗</value>
+  </data>
+  <data name="Status_ProcessInQueue" xml:space="preserve">
+    <value>進程在佇列中</value>
+  </data>
+  <data name="Status_ProcessPaused" xml:space="preserve">
+    <value>進程已暫停</value>
+  </data>
+  <data name="Status_ProcessPausing" xml:space="preserve">
+    <value>進程暫停</value>
+  </data>
+  <data name="Status_ProcessSkipped" xml:space="preserve">
+    <value>已跳過</value>
+  </data>
+  <data name="Status_ProcessStart" xml:space="preserve">
+    <value>行程啟動</value>
+  </data>
+  <data name="Status_ProcessStopped" xml:space="preserve">
+    <value>進程已停止</value>
+  </data>
+  <data name="Status_ProcessStopping" xml:space="preserve">
+    <value>進程已停止</value>
+  </data>
+  <data name="Status_Processed" xml:space="preserve">
+    <value>已處理</value>
+  </data>
+  <data name="Status_Processing" xml:space="preserve">
+    <value>處理中</value>
+  </data>
+  <data name="Status_ProcessingAll" xml:space="preserve">
+    <value>處理所有</value>
+  </data>
+  <data name="Status_ProcessingOne" xml:space="preserve">
+    <value>處理一個</value>
+  </data>
+  <data name="Status_Ready" xml:space="preserve">
+    <value>就緒</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="StopAll" xml:space="preserve">
+    <value>全部停止</value>
+  </data>
+  <data name="StopAllProcesses" xml:space="preserve">
+    <value>停止所有進程？</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>訂閱</value>
+  </data>
+  <data name="SubscribeNow" xml:space="preserve">
+    <value>現在訂閱</value>
+  </data>
+  <data name="SuggestAFeature" xml:space="preserve">
+    <value>推薦一個功能</value>
+  </data>
+  <data name="Support" xml:space="preserve">
+    <value>支援</value>
+  </data>
+  <data name="SupportDescriptionHint" xml:space="preserve">
+    <value>為了提高我們提供修復的能力，請徹底解釋這個問題。</value>
+  </data>
+  <data name="SupportFor" xml:space="preserve">
+    <value>支持</value>
+  </data>
+  <data name="Sync" xml:space="preserve">
+    <value>同步</value>
+  </data>
+  <data name="SyncDesc" xml:space="preserve">
+    <value>此操作將使目標磁碟機中的資料與磁碟機 {0} 相同（與磁碟機 {0} 不相同的資料將被刪除）。</value>
+  </data>
+  <data name="SyncTitle" xml:space="preserve">
+    <value>您想要從 {0} 同步到 {1} 嗎？</value>
+  </data>
+  <data name="TermsOfService" xml:space="preserve">
+    <value>服务条款</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>主題</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>黑暗的</value>
+  </data>
+  <data name="ThemeDescription" xml:space="preserve">
+    <value>選擇您希望應用程式顯示的設定。</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>光</value>
+  </data>
+  <data name="ThemeSetting" xml:space="preserve">
+    <value>主題設定</value>
+  </data>
+  <data name="ThemeUsingSystemSetting" xml:space="preserve">
+    <value>使用系統設定</value>
+  </data>
+  <data name="Then" xml:space="preserve">
+    <value>然後</value>
+  </data>
+  <data name="ThisFieldIsRequired" xml:space="preserve">
+    <value>此项为必填项</value>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>時間</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>標題</value>
+  </data>
+  <data name="To" xml:space="preserve">
+    <value>到</value>
+  </data>
+  <data name="ToSAcceptCypher" xml:space="preserve">
+    <value>接受条款并开始</value>
+  </data>
+  <data name="ToSAcceptKing" xml:space="preserve">
+    <value>已确认并同意</value>
+  </data>
+  <data name="ToSAcceptLab" xml:space="preserve">
+    <value>确认并继续</value>
+  </data>
+  <data name="ToSAcceptLay" xml:space="preserve">
+    <value>同意并打开</value>
+  </data>
+  <data name="ToSAcceptSerene" xml:space="preserve">
+    <value>同意条款并打开</value>
+  </data>
+  <data name="ToSAcceptSpring" xml:space="preserve">
+    <value>我确认条款</value>
+  </data>
+  <data name="ToSAcceptStream" xml:space="preserve">
+    <value>我理解并同意</value>
+  </data>
+  <data name="ToSAcceptVision" xml:space="preserve">
+    <value>接受并开始</value>
+  </data>
+  <data name="ToSAckCypher" xml:space="preserve">
+    <value>我同意條款與外部服務限制。</value>
+  </data>
+  <data name="ToSAckKing" xml:space="preserve">
+    <value>我接受條款與外部依賴規則。</value>
+  </data>
+  <data name="ToSAckLab" xml:space="preserve">
+    <value>我接受條款與服務使用政策。</value>
+  </data>
+  <data name="ToSAckLay" xml:space="preserve">
+    <value>我同意條款與第三方平台限制。</value>
+  </data>
+  <data name="ToSAckSerene" xml:space="preserve">
+    <value>我同意條款與服務提供政策。</value>
+  </data>
+  <data name="ToSAckSpring" xml:space="preserve">
+    <value>我接受條款與第三方約束。</value>
+  </data>
+  <data name="ToSAckStream" xml:space="preserve">
+    <value>我同意條款與第三方依賴性。</value>
+  </data>
+  <data name="ToSAckVision" xml:space="preserve">
+    <value>我接受條款與服務可用性規則。</value>
+  </data>
+  <data name="ToSExitCypher" xml:space="preserve">
+    <value>暂时跳过</value>
+  </data>
+  <data name="ToSExitKing" xml:space="preserve">
+    <value>现在不需要</value>
+  </data>
+  <data name="ToSExitLab" xml:space="preserve">
+    <value>拒绝并关闭</value>
+  </data>
+  <data name="ToSExitLay" xml:space="preserve">
+    <value>下次再问我</value>
+  </data>
+  <data name="ToSExitSerene" xml:space="preserve">
+    <value>稍后再决定</value>
+  </data>
+  <data name="ToSExitSpring" xml:space="preserve">
+    <value>我稍后再看</value>
+  </data>
+  <data name="ToSExitStream" xml:space="preserve">
+    <value>稍后再 nói (稍后再说)</value>
+  </data>
+  <data name="ToSExitVision" xml:space="preserve">
+    <value>现在不</value>
+  </data>
+  <data name="ToSHeaderCypher" xml:space="preserve">
+    <value>体验</value>
+  </data>
+  <data name="ToSHeaderKing" xml:space="preserve">
+    <value>问候来自</value>
+  </data>
+  <data name="ToSHeaderLab" xml:space="preserve">
+    <value>开始使用</value>
+  </data>
+  <data name="ToSHeaderLay" xml:space="preserve">
+    <value>发现</value>
+  </data>
+  <data name="ToSHeaderSerene" xml:space="preserve">
+    <value>感受</value>
+  </data>
+  <data name="ToSHeaderSpring" xml:space="preserve">
+    <value>开启之旅</value>
+  </data>
+  <data name="ToSHeaderStream" xml:space="preserve">
+    <value>欢迎使用</value>
+  </data>
+  <data name="ToSHeaderVision" xml:space="preserve">
+    <value>探索</value>
+  </data>
+  <data name="ToSLinkCypher" xml:space="preserve">
+    <value>閱讀外部服務條款</value>
+  </data>
+  <data name="ToSLinkKing" xml:space="preserve">
+    <value>審閱外部與完整條款</value>
+  </data>
+  <data name="ToSLinkLab" xml:space="preserve">
+    <value>閱讀使用條款與隱私</value>
+  </data>
+  <data name="ToSLinkLay" xml:space="preserve">
+    <value>查看平台條款與政策</value>
+  </data>
+  <data name="ToSLinkSerene" xml:space="preserve">
+    <value>關於服務與法律條款</value>
+  </data>
+  <data name="ToSLinkSpring" xml:space="preserve">
+    <value>第三方條款與詳情</value>
+  </data>
+  <data name="ToSLinkStream" xml:space="preserve">
+    <value>閱讀依賴性與條款</value>
+  </data>
+  <data name="ToSLinkVision" xml:space="preserve">
+    <value>查看可用性規則與條款</value>
+  </data>
+  <data name="ToSTitleCypher" xml:space="preserve">
+    <value>开始使用</value>
+  </data>
+  <data name="ToSTitleKing" xml:space="preserve">
+    <value>快速入门</value>
+  </data>
+  <data name="ToSTitleLab" xml:space="preserve">
+    <value>介绍</value>
+  </data>
+  <data name="ToSTitleLay" xml:space="preserve">
+    <value>问候</value>
+  </data>
+  <data name="ToSTitleSerene" xml:space="preserve">
+    <value>应用信息</value>
+  </data>
+  <data name="ToSTitleSpring" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="ToSTitleStream" xml:space="preserve">
+    <value>欢迎</value>
+  </data>
+  <data name="ToSTitleVision" xml:space="preserve">
+    <value>你好！</value>
+  </data>
+  <data name="ToSUsb" xml:space="preserve">
+    <value>_</value>
+  </data>
+  <data name="TooSoon" xml:space="preserve">
+    <value>您发送得太快了！</value>
+  </data>
+  <data name="TooSoonDesc" xml:space="preserve">
+    <value>请等待 {0} 秒后再发送。</value>
+  </data>
+  <data name="Top" xml:space="preserve">
+    <value>頂部</value>
+  </data>
+  <data name="TotalCapacity" xml:space="preserve">
+    <value>總容量</value>
+  </data>
+  <data name="Transfer" xml:space="preserve">
+    <value>轉移</value>
+  </data>
+  <data name="Transparent" xml:space="preserve">
+    <value>透明的</value>
+  </data>
+  <data name="TrialLimitReachedSubTitle" xml:space="preserve">
+    <value>要完全處理列表，請重新啟動應用程式以重置計數器或購買高級版本。</value>
+  </data>
+  <data name="TrialLimitReachedTitle" xml:space="preserve">
+    <value>已達到進程限制 - {0}</value>
+  </data>
+  <data name="TrialLimitSticky" xml:space="preserve">
+    <value>限制：{0}</value>
+  </data>
+  <data name="TryNow" xml:space="preserve">
+    <value>立即試用</value>
+  </data>
+  <data name="USBConnected" xml:space="preserve">
+    <value>已連接的 USB 裝置</value>
+  </data>
+  <data name="Unallocated" xml:space="preserve">
+    <value>未格式化</value>
+  </data>
+  <data name="Undefined" xml:space="preserve">
+    <value>未定义</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="UnknownError" xml:space="preserve">
+    <value>未知錯誤</value>
+  </data>
+  <data name="Unlock" xml:space="preserve">
+    <value>開鎖</value>
+  </data>
+  <data name="UnlockDrives" xml:space="preserve">
+    <value>解锁驱动器</value>
+  </data>
+  <data name="UnlockSelected" xml:space="preserve">
+    <value>解除所選</value>
+  </data>
+  <data name="Unsecure" xml:space="preserve">
+    <value>解密</value>
+  </data>
+  <data name="UnsecureSelected" xml:space="preserve">
+    <value>解密选定项</value>
+  </data>
+  <data name="Unsecured" xml:space="preserve">
+    <value>未加密</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="UpdateAll" xml:space="preserve">
+    <value>全部更新</value>
+  </data>
+  <data name="UpdateNow" xml:space="preserve">
+    <value>立即更新</value>
+  </data>
+  <data name="UpdateSuccessful" xml:space="preserve">
+    <value>已更新至最新版本</value>
+  </data>
+  <data name="UpdateSuccessfulDesc" xml:space="preserve">
+    <value>请重新启动应用以完成更新。</value>
+  </data>
+  <data name="Url" xml:space="preserve">
+    <value>URL</value>
+  </data>
+  <data name="Urls" xml:space="preserve">
+    <value>URLs</value>
+  </data>
+  <data name="Use" xml:space="preserve">
+    <value>使用</value>
+  </data>
+  <data name="Used" xml:space="preserve">
+    <value>使用过的</value>
+  </data>
+  <data name="UsedSpace" xml:space="preserve">
+    <value>使用了{0}</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>帳戶</value>
+  </data>
+  <data name="ValueCannotBeEmpty" xml:space="preserve">
+    <value>值不能为空</value>
+  </data>
+  <data name="Vendor" xml:space="preserve">
+    <value>廠商</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="VerticalFlip" xml:space="preserve">
+    <value>垂直翻轉</value>
+  </data>
+  <data name="Video" xml:space="preserve">
+    <value>影片</value>
+  </data>
+  <data name="VideoInfo" xml:space="preserve">
+    <value>視訊訊息</value>
+  </data>
+  <data name="Videos" xml:space="preserve">
+    <value>影片</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>看法</value>
+  </data>
+  <data name="ViewAll" xml:space="preserve">
+    <value>看全部</value>
+  </data>
+  <data name="Volume" xml:space="preserve">
+    <value>卷</value>
+  </data>
+  <data name="VolumeInformation" xml:space="preserve">
+    <value>卷信息</value>
+  </data>
+  <data name="VolumeName" xml:space="preserve">
+    <value>卷名</value>
+  </data>
+  <data name="VolumeSN" xml:space="preserve">
+    <value>卷 SN</value>
+  </data>
+  <data name="VolumeSerialNumber" xml:space="preserve">
+    <value>卷序列号</value>
+  </data>
+  <data name="VolumeofDisk" xml:space="preserve">
+    <value>磁碟容量</value>
+  </data>
+  <data name="Volumes" xml:space="preserve">
+    <value>卷</value>
+  </data>
+  <data name="W" xml:space="preserve">
+    <value>瓦</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="WelcomeDesc0" xml:space="preserve">
+    <value>体验专为组织、安全及优化移动驱动器而设计的专业生态系统，搭载前沿的驱动器管理技术。</value>
+  </data>
+  <data name="WelcomeDesc1" xml:space="preserve">
+    <value>凭借增强的传输速率与专为大规模数据协作和数字归档打造的极简界面，全面掌控您的文件。</value>
+  </data>
+  <data name="WelcomeDesc2" xml:space="preserve">
+    <value>使用本工具即表示您同意仅进行合法的存储管理。您承诺尊重知识产权，并确保所有数据操作符合全球及当地法律法规。告知：本工具作为中立的本地管理程序运行。开发者不监控或访问用户数据；用户对其存储设备内文件的完整性与合法性承担全部责任。</value>
+  </data>
+  <data name="WelcomeTitle0" xml:space="preserve">
+    <value>高级便携存储套件</value>
+  </data>
+  <data name="WelcomeTitle1" xml:space="preserve">
+    <value>精准数据管控</value>
+  </data>
+  <data name="WelcomeTitle2" xml:space="preserve">
+    <value>法律与合规标准</value>
+  </data>
+  <data name="WiFi" xml:space="preserve">
+    <value>Wi-Fi</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>寬度</value>
+  </data>
+  <data name="Year" xml:space="preserve">
+    <value>年</value>
+  </data>
+  <data name="Years" xml:space="preserve">
+    <value>年</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>是的</value>
+  </data>
+  <data name="YourEmail" xml:space="preserve">
+    <value>你的郵件</value>
+  </data>
+  <data name="YourEmailHint" xml:space="preserve">
+    <value>我們用它來聯絡您</value>
+  </data>
+  <data name="ZoomInWithShortcut" xml:space="preserve">
+    <value>使用快捷方式放大</value>
+  </data>
+  <data name="ZoomOutWithShortcut" xml:space="preserve">
+    <value>使用快捷方式缩小</value>
+  </data>
+  <data name="ZoomToFitWithShortcut" xml:space="preserve">
+    <value>缩放以适应快捷方式</value>
+  </data>
+  <data name="_" xml:space="preserve">
+    <value>_</value>
+  </data>
+  <data name="_10Days" xml:space="preserve">
+    <value>10天</value>
+  </data>
+  <data name="_10Minutes" xml:space="preserve">
+    <value>10分鐘</value>
+  </data>
+  <data name="_10Months" xml:space="preserve">
+    <value>10個月</value>
+  </data>
+  <data name="_10Seconds" xml:space="preserve">
+    <value>10秒</value>
+  </data>
+  <data name="_11Months" xml:space="preserve">
+    <value>11個月</value>
+  </data>
+  <data name="_12Months" xml:space="preserve">
+    <value>12個月</value>
+  </data>
+  <data name="_15Days" xml:space="preserve">
+    <value>15天</value>
+  </data>
+  <data name="_15Minutes" xml:space="preserve">
+    <value>15分鐘</value>
+  </data>
+  <data name="_15Seconds" xml:space="preserve">
+    <value>15秒</value>
+  </data>
+  <data name="_1Day" xml:space="preserve">
+    <value>1天</value>
+  </data>
+  <data name="_1Hour" xml:space="preserve">
+    <value>1小時</value>
+  </data>
+  <data name="_1Minute" xml:space="preserve">
+    <value>1分鐘</value>
+  </data>
+  <data name="_1Month" xml:space="preserve">
+    <value>1個月</value>
+  </data>
+  <data name="_20Days" xml:space="preserve">
+    <value>20天</value>
+  </data>
+  <data name="_20Minutes" xml:space="preserve">
+    <value>20分鐘</value>
+  </data>
+  <data name="_20Seconds" xml:space="preserve">
+    <value>20秒</value>
+  </data>
+  <data name="_25Minutes" xml:space="preserve">
+    <value>25分鐘</value>
+  </data>
+  <data name="_25Seconds" xml:space="preserve">
+    <value>25秒</value>
+  </data>
+  <data name="_2Days" xml:space="preserve">
+    <value>2天</value>
+  </data>
+  <data name="_2Hours" xml:space="preserve">
+    <value>2小時</value>
+  </data>
+  <data name="_2Minutes" xml:space="preserve">
+    <value>2分鐘</value>
+  </data>
+  <data name="_2Months" xml:space="preserve">
+    <value>2個月</value>
+  </data>
+  <data name="_30Days" xml:space="preserve">
+    <value>30天</value>
+  </data>
+  <data name="_30Minutes" xml:space="preserve">
+    <value>30分鐘</value>
+  </data>
+  <data name="_30Seconds" xml:space="preserve">
+    <value>30秒</value>
+  </data>
+  <data name="_3Days" xml:space="preserve">
+    <value>3天</value>
+  </data>
+  <data name="_3Hours" xml:space="preserve">
+    <value>3小時</value>
+  </data>
+  <data name="_3Minutes" xml:space="preserve">
+    <value>3分鐘</value>
+  </data>
+  <data name="_3Months" xml:space="preserve">
+    <value>3個月</value>
+  </data>
+  <data name="_40Seconds" xml:space="preserve">
+    <value>40秒</value>
+  </data>
+  <data name="_45Minutes" xml:space="preserve">
+    <value>45分鐘</value>
+  </data>
+  <data name="_45Seconds" xml:space="preserve">
+    <value>45秒</value>
+  </data>
+  <data name="_4Days" xml:space="preserve">
+    <value>4天</value>
+  </data>
+  <data name="_4Months" xml:space="preserve">
+    <value>4個月</value>
+  </data>
+  <data name="_5Days" xml:space="preserve">
+    <value>5天</value>
+  </data>
+  <data name="_5Minutes" xml:space="preserve">
+    <value>5分鐘</value>
+  </data>
+  <data name="_5Months" xml:space="preserve">
+    <value>5個月</value>
+  </data>
+  <data name="_5Seconds" xml:space="preserve">
+    <value>5秒</value>
+  </data>
+  <data name="_60Days" xml:space="preserve">
+    <value>60天</value>
+  </data>
+  <data name="_60Seconds" xml:space="preserve">
+    <value>60秒</value>
+  </data>
+  <data name="_6Days" xml:space="preserve">
+    <value>6天</value>
+  </data>
+  <data name="_6Months" xml:space="preserve">
+    <value>6個月</value>
+  </data>
+  <data name="_7Days" xml:space="preserve">
+    <value>7天</value>
+  </data>
+  <data name="_7Months" xml:space="preserve">
+    <value>7個月</value>
+  </data>
+  <data name="_8Months" xml:space="preserve">
+    <value>8個月</value>
+  </data>
+  <data name="_90Days" xml:space="preserve">
+    <value>90天</value>
+  </data>
+  <data name="_9Months" xml:space="preserve">
+    <value>9個月</value>
+  </data>
+</root>

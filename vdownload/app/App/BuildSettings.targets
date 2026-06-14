@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <AppName>YTDownloader</AppName>
+
+    <EnableMediaDownloader>true</EnableMediaDownloader>
+  </PropertyGroup>
+</Project>

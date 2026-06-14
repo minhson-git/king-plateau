@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup>
+    <AppName>UsbFlashUtility</AppName>
+    <ToS>ToSUsb</ToS>
+
+    <EnableTrayIcon>true</EnableTrayIcon>
+    <EnableWMI>true</EnableWMI>
+  </PropertyGroup>
+</Project>

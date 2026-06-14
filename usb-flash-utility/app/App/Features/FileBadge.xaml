@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<StackPanel
+    x:Class="IOApp.Features.FileBadge"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Height="24"
+    Padding="12,0,12,0"
+    HorizontalAlignment="Left"
+    Background="{ThemeResource Border}"
+    CornerRadius="12"
+    Orientation="Horizontal"
+    Spacing="6"
+    Visibility="{x:Bind Item.SecureType, Mode=OneWay, ConverterParameter=Unsecured, Converter={StaticResource InvertedAny}}"
+    mc:Ignorable="d">
+    <TextBlock
+        VerticalAlignment="Center"
+        FontSize="10"
+        FontWeight="Bold"
+        Text="{x:Bind Item.SecureTypeInfo.Info, Mode=OneWay}" />
+    <Border Grid.Column="1">
+        <FontIcon FontSize="10" Glyph="&#xE72E;" />
+    </Border>
+</StackPanel>

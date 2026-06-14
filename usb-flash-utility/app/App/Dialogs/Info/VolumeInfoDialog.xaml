@@ -1,0 +1,181 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ap:BaseInfoDialog
+    x:Class="IOApp.Pages.VolumeInfoDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:af="using:IOApp.Features"
+    xmlns:ag="using:IOApp.Gens"
+    xmlns:ap="using:IOApp.Pages"
+    xmlns:cui="using:IOCore.UI"
+    xmlns:cuib="using:IOCore.UI.Behaviors"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    NavigationCacheMode="Enabled"
+    mc:Ignorable="d">
+
+    <ap:BaseInfoDialog.Resources>
+        <af:HealthStatusColorConverter x:Key="HealthStatusColor" />
+    </ap:BaseInfoDialog.Resources>
+
+    <Grid
+        Width="600"
+        Height="540"
+        Padding="10">
+        <ScrollViewer>
+            <StackPanel Padding="10" Spacing="10">
+                <TextBlock FontSize="11">
+                    <Run
+                        FontSize="16"
+                        FontWeight="SemiBold"
+                        Text="{ag:SR K=VolumeInformation}" />
+                    <LineBreak />
+                    <Run Text="{x:Bind VolumeItem.DiskInfo.Caption, Mode=OneWay}" />
+                    <Run Text="{x:Bind VolumeItem.DiskInfo.BusType, Mode=OneWay, ConverterParameter='({0})', Converter={StaticResource TextFormat}}" />
+                    <Run Text=" • " />
+                    <Run Text="{x:Bind VolumeItem.DiskInfo.SerialNumber, Mode=OneWay}" />
+                    <Run Text="›" />
+                    <Run
+                        FontWeight="SemiBold"
+                        Foreground="{ThemeResource ThemeSecondary}"
+                        Text="{x:Bind VolumeItem.Name, Mode=OneWay}" />
+                </TextBlock>
+
+                <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="10">
+                    <cui:SquareIcon
+                        VerticalAlignment="Center"
+                        cuib:ColorModifier.BackgroundOpacity="0.05"
+                        Background="{x:Bind VolumeItem.DiskInfo.DriveKindInfo.PrimaryColor, Mode=OneWay, Converter={StaticResource ColorToBrush}}"
+                        Foreground="{x:Bind VolumeItem.DiskInfo.DriveKindInfo.PrimaryColor, Mode=OneWay, Converter={StaticResource ColorToBrush}}"
+                        Icon="{x:Bind VolumeItem.DiskInfo.DriveKindInfo.Icon, Mode=OneWay}" />
+
+                    <StackPanel Grid.Column="1">
+                        <TextBlock FontWeight="SemiBold">
+                            <Run Text="{x:Bind VolumeItem.Name, Mode=OneWay}" />
+                            <Run Text="{x:Bind VolumeItem.LetterWithSemicolon, ConverterParameter='({0})', Converter={StaticResource TextFormat}}" />
+                        </TextBlock>
+
+                        <TextBlock FontSize="14">
+                            <Run Text="{x:Bind VolumeItem.DiskInfo.DriveKindInfo.Text, Mode=OneWay}" />
+                            <Run Text="•" />
+                            <Run Text="{x:Bind VolumeItem.DiskInfo.Caption, Mode=OneWay}" />
+                            <Run Text="{x:Bind VolumeItem.Size, Mode=OneWay, Converter={StaticResource FileSizeToText}}" />
+                        </TextBlock>
+                    </StackPanel>
+
+                    <Border
+                        Grid.Column="2"
+                        Padding="4,2"
+                        VerticalAlignment="Top"
+                        Background="{ThemeResource Border}"
+                        CornerRadius="4">
+                        <TextBlock
+                            FontSize="11"
+                            FontWeight="SemiBold"
+                            Text="{x:Bind VolumeItem.FileSystem, Mode=OneWay}" />
+                    </Border>
+                </Grid>
+
+                <cui:Separator />
+
+                <Grid
+                    ColumnDefinitions="*,*"
+                    ColumnSpacing="10"
+                    RowDefinitions="Auto,Auto,Auto"
+                    RowSpacing="10">
+                    <cui:LabelButton Label="{ag:SR K=Size, UseCase=UpperCase}" Value="{x:Bind VolumeItem.Size, Mode=OneWay, Converter={StaticResource FileSizeToText}}" />
+
+                    <cui:LabelButton
+                        Grid.Column="1"
+                        Label="{ag:SR K=Free,
+                                      UseCase=UpperCase}"
+                        Value="{x:Bind VolumeItem.FreeSpace, Mode=OneWay, Converter={StaticResource FileSizeToText}}" />
+
+                    <cui:LabelButton
+                        Grid.Row="1"
+                        Label="{ag:SR K=Used,
+                                      UseCase=UpperCase}"
+                        Value="{x:Bind VolumeItem.UsedSize, Mode=OneWay, Converter={StaticResource FileSizeToText}}" />
+
+                    <cui:LabelButton
+                        Grid.Row="2"
+                        Label="{ag:SR K=Vendor,
+                                      UseCase=UpperCase}"
+                        Value="{x:Bind VolumeItem.DiskInfo.Vendor, Mode=OneWay}" />
+
+                    <cui:LabelButton
+                        Grid.Row="1"
+                        Grid.Column="1"
+                        Label="{ag:SR K=VolumeSN,
+                                      UseCase=UpperCase}"
+                        ToolTipService.ToolTip="{ag:SR K=VolumeSerialNumber}"
+                        Value="{x:Bind VolumeItem.SerialNumber, Mode=OneWay}" />
+                </Grid>
+
+                <StackPanel Spacing="10" Visibility="{x:Bind VolumeItem.Score, Mode=OneWay, ConverterParameter=79, Converter={StaticResource LessThan}}">
+                    <Grid
+                        Padding="10"
+                        Background="{ThemeResource ForegroundLight}"
+                        ColumnDefinitions="*,Auto"
+                        ColumnSpacing="15"
+                        CornerRadius="10">
+                        <TextBlock TextWrapping="WrapWholeWords">
+                            <Run
+                                FontSize="16"
+                                FontWeight="SemiBold"
+                                Text="{ag:SR K=PerformanceDegradation}" />
+                            <LineBreak />
+                            <Run Text="{ag:SR K=PerformanceDegradationDesc}" />
+                        </TextBlock>
+
+                        <TextBlock
+                            Grid.Column="1"
+                            FontSize="11"
+                            FontWeight="SemiBold"
+                            Foreground="{x:Bind VolumeItem.DiskInfo.Status, Mode=OneWay, Converter={StaticResource HealthStatusColor}}"
+                            HorizontalTextAlignment="Right">
+                            <Run
+                                FontSize="24"
+                                FontWeight="Normal"
+                                Text="{x:Bind VolumeItem.Score, Mode=OneWay}" />
+                            <LineBreak />
+                            <Run Text="{ag:SR K=Status, UseCase=UpperCase}" />
+                            <Run Text=": " />
+                            <Run Text="{x:Bind VolumeItem.DiskInfo.Status, Mode=OneWay}" />
+                        </TextBlock>
+                    </Grid>
+
+                    <StackPanel
+                        Margin="0,20,0,0"
+                        Padding="10"
+                        HorizontalAlignment="Stretch"
+                        Background="{ThemeResource ForegroundLight}"
+                        BorderBrush="{ThemeResource ThemeSecondary}"
+                        BorderThickness="1"
+                        CornerRadius="10"
+                        Spacing="10">
+                        <TextBlock
+                            VerticalAlignment="Center"
+                            FontSize="16"
+                            FontWeight="Bold"
+                            Foreground="{ThemeResource ThemeSecondary}"
+                            Text="{ag:SR K=RecommendedAction}" />
+
+                        <TextBlock
+                            LineHeight="22"
+                            Text="{ag:SR K=CleanWarningDesc2}"
+                            TextWrapping="WrapWholeWords" />
+
+                        <cui:IconTextButton
+                            HorizontalAlignment="Center"
+                            Command="{x:Bind CleanCommand}"
+                            Icon="&#xEA99;"
+                            IsThemeEnabled="True"
+                            Scheme="Theme"
+                            Size="XXL"
+                            Text="{ag:SR K=DeepCleanse}" />
+                    </StackPanel>
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</ap:BaseInfoDialog>

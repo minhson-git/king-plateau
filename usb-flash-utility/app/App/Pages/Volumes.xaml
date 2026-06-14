@@ -1,0 +1,367 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<aw:MainWindowPage
+    x:Class="IOApp.Pages.Volumes"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:ad="using:IOCore.Dialogs"
+    xmlns:af="using:IOApp.Features"
+    xmlns:ag="using:IOApp.Gens"
+    xmlns:ap="using:IOApp.Pages"
+    xmlns:aw="using:IOApp.Windows"
+    xmlns:c="using:IOCore"
+    xmlns:cl="using:IOCore.License"
+    xmlns:cp="using:IOCore.Premium"
+    xmlns:cui="using:IOCore.UI"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    NavigationCacheMode="Enabled"
+    mc:Ignorable="d">
+
+    <aw:MainWindowPage.Resources>
+        <ap:VolumesProxy x:Name="Proxy" _="{x:Bind}" />
+    </aw:MainWindowPage.Resources>
+
+    <Grid ColumnDefinitions="360,*">
+        <cui:AZ IsA="{x:Bind RefinedVolumes.IsEmpty, Mode=OneWay}">
+            <cui:AZ.A>
+                <cui:EmptyList
+                    Margin="20"
+                    Icon="&#xEDA2;"
+                    Text="{ag:SR K=InsertDriveMessage}" />
+            </cui:AZ.A>
+            <cui:AZ.B>
+                <Grid RowDefinitions="Auto,*">
+                    <Grid
+                        Height="40"
+                        Padding="20,0"
+                        ColumnDefinitions="*,Auto">
+                        <TextBlock
+                            VerticalAlignment="Center"
+                            Foreground="{ThemeResource Foreground2}"
+                            Text="{x:Bind RefinedVolumes.Count, Mode=OneWay, Converter={StaticResource ItemCounter}}" />
+                        <cui:IconButton
+                            Grid.Column="1"
+                            VerticalAlignment="Center"
+                            Flyout="{x:Bind SecureFilterRadioMenuFlyout}"
+                            Icon="{x:Bind SecureFilterRadioMenuFlyout.CheckedItem.OriginalIcon, Mode=OneWay}"
+                            Size="SM"
+                            Variant="Text" />
+                    </Grid>
+
+                    <ListView
+                        Grid.Row="1"
+                        Margin="5,0"
+                        IsEnabled="{x:Bind Status.IsNotLoading, Mode=OneWay}"
+                        ItemsSource="{x:Bind RefinedVolumes.ViewItems}"
+                        SelectedItem="{x:Bind SelectedVolumeItem, Mode=TwoWay}">
+                        <ListView.ItemTemplate>
+                            <DataTemplate x:DataType="af:VolumeItem">
+                                <Grid
+                                    Padding="5,10"
+                                    ColumnDefinitions="Auto,*,Auto"
+                                    ColumnSpacing="10"
+                                    CornerRadius="5">
+                                    <Border
+                                        Width="45"
+                                        Height="45"
+                                        Background="{ThemeResource FieldsetBackground}"
+                                        CornerRadius="5">
+                                        <TextBlock
+                                            HorizontalAlignment="Center"
+                                            VerticalAlignment="Center"
+                                            FontSize="24"
+                                            Text="{x:Bind LetterWithSemicolon}" />
+                                    </Border>
+
+                                    <Grid Grid.Column="1" RowDefinitions="*,Auto">
+                                        <TextBlock FontSize="14" Text="{x:Bind Name, Mode=OneWay}" />
+
+                                        <StackPanel Grid.Row="1">
+                                            <TextBlock FontSize="12">
+                                                <Run Text="{ag:SR K=Free}" />
+                                                <Run Text=": " />
+                                                <Run Text="{x:Bind FreeSpace, Mode=OneWay, Converter={StaticResource FileSizeToText}}" />
+                                                <Run Text=" / " />
+                                                <Run Text="{x:Bind Size, Mode=OneWay, Converter={StaticResource FileSizeToText}}" />
+                                            </TextBlock>
+
+                                            <TextBlock
+                                                FontSize="12"
+                                                FontStyle="Italic"
+                                                Foreground="{ThemeResource Foreground2}">
+                                                <Run Text="{ag:SR K=Used}" />
+                                                <Run Text=": " />
+                                                <Run Text="{x:Bind UsedSize, Mode=OneWay, Converter={StaticResource FileSizeToText}}" />
+                                            </TextBlock>
+                                        </StackPanel>
+                                    </Grid>
+
+                                    <Grid Grid.Column="2" RowDefinitions="Auto,*,Auto">
+                                        <StackPanel
+                                            HorizontalAlignment="Right"
+                                            Orientation="Horizontal"
+                                            Spacing="5">
+                                            <TextBlock
+                                                VerticalAlignment="Center"
+                                                FontSize="10"
+                                                Text="{x:Bind FileSystem, Mode=OneWay}" />
+
+                                            <cui:IconButton
+                                                Command="{x:Bind c:Commands.RevealInFileExplorerCommand}"
+                                                CommandParameter="{Binding Path}"
+                                                Icon="&#xE8DA;"
+                                                Size="SM"
+                                                Variant="Text" />
+                                        </StackPanel>
+
+                                        <af:FileBadge
+                                            Grid.Row="2"
+                                            HorizontalAlignment="Right"
+                                            Item="{x:Bind}" />
+                                    </Grid>
+                                </Grid>
+                            </DataTemplate>
+                        </ListView.ItemTemplate>
+                    </ListView>
+                </Grid>
+            </cui:AZ.B>
+        </cui:AZ>
+
+        <Grid
+            Grid.Column="1"
+            Padding="20"
+            Background="{ThemeResource Foreground_0_1}"
+            RowDefinitions="*,Auto">
+            <StackPanel Spacing="10">
+                <TextBlock
+                    FontSize="16"
+                    FontWeight="SemiBold"
+                    Text="{ag:SR K=Detail}" />
+
+                <cui:AZ IsA="{x:Bind SelectedVolumeItem, Mode=OneWay, Converter={StaticResource IsNull}}">
+                    <cui:AZ.A>
+                        <cui:IconTextBlock
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Icon="&#xEDA2;"
+                            Text="{ag:SR K=NoInformationFound}" />
+                    </cui:AZ.A>
+                    <cui:AZ.B>
+                        <Grid
+                            Padding="20"
+                            Background="{ThemeResource Foreground_0_1}"
+                            ColumnDefinitions="*,*,*,*"
+                            ColumnSpacing="10"
+                            CornerRadius="5"
+                            RowDefinitions="Auto,Auto,Auto"
+                            RowSpacing="10">
+
+                            <cui:LabelButton
+                                Padding="5"
+                                Background="Transparent"
+                                BorderThickness="0"
+                                CornerRadius="5"
+                                Label="{ag:SR K=Name,
+                                              UseCase=UpperCase}"
+                                Value="{x:Bind SelectedVolumeItem.Name, Mode=OneWay}" />
+
+                            <cui:LabelButton
+                                Grid.Column="1"
+                                Padding="5"
+                                Background="Transparent"
+                                BorderThickness="0"
+                                CornerRadius="5"
+                                Label="{ag:SR K=FileSystem,
+                                              UseCase=UpperCase}"
+                                Value="{x:Bind SelectedVolumeItem.FileSystem, Mode=OneWay}" />
+
+                            <cui:LabelButton
+                                Grid.Column="2"
+                                Padding="5"
+                                Background="Transparent"
+                                BorderThickness="0"
+                                CornerRadius="5"
+                                Label="{ag:SR K=Serial,
+                                              UseCase=UpperCase}"
+                                Value="{x:Bind SelectedVolumeItem.SerialNumber, Mode=OneWay}" />
+
+                            <af:FileBadge
+                                Grid.Column="3"
+                                HorizontalAlignment="Right"
+                                VerticalAlignment="Top"
+                                Item="{x:Bind SelectedVolumeItem, Mode=OneWay}" />
+
+                            <cui:LabelButton
+                                Grid.Row="1"
+                                Grid.ColumnSpan="4"
+                                Padding="5"
+                                Background="Transparent"
+                                BorderThickness="0"
+                                CornerRadius="5"
+                                Label="{ag:SR K=DiskCaption,
+                                              UseCase=UpperCase}"
+                                Value="{x:Bind SelectedVolumeItem.DiskInfo.Caption, Mode=OneWay}" />
+
+                            <cui:LabelButton
+                                Grid.Row="2"
+                                Padding="5"
+                                Background="Transparent"
+                                BorderThickness="0"
+                                CornerRadius="5"
+                                Label="{ag:SR K=TotalCapacity,
+                                              UseCase=UpperCase}"
+                                Value="{x:Bind SelectedVolumeItem.Size, Mode=OneWay, Converter={StaticResource FileSizeToText}}" />
+
+                            <cui:LabelButton
+                                Grid.Row="2"
+                                Grid.Column="1"
+                                Padding="5"
+                                Background="Transparent"
+                                BorderThickness="0"
+                                CornerRadius="5"
+                                Label="{ag:SR K=Used,
+                                              UseCase=UpperCase}"
+                                Value="{x:Bind SelectedVolumeItem.UsedSize, Mode=OneWay, Converter={StaticResource FileSizeToText}}" />
+
+                            <cui:LabelButton
+                                Grid.Row="2"
+                                Grid.Column="2"
+                                Padding="5"
+                                Background="Transparent"
+                                BorderThickness="0"
+                                CornerRadius="5"
+                                Label="{ag:SR K=Free,
+                                              UseCase=UpperCase}"
+                                Value="{x:Bind SelectedVolumeItem.FreeSpace, Mode=OneWay, Converter={StaticResource FileSizeToText}}" />
+
+                            <StackPanel
+                                Grid.Row="2"
+                                Grid.Column="3"
+                                Padding="5"
+                                VerticalAlignment="Center"
+                                Spacing="5">
+                                <TextBlock
+                                    Grid.Column="2"
+                                    HorizontalAlignment="Right"
+                                    Text="{x:Bind SelectedVolumeItem.UsedPercentText, Mode=OneWay}" />
+
+                                <cui:CapacityBar
+                                    Height="6"
+                                    Maximum="{x:Bind SelectedVolumeItem.Size, Mode=OneWay, Converter={StaticResource Primitive}}"
+                                    Value="{x:Bind SelectedVolumeItem.UsedSize, Mode=OneWay, Converter={StaticResource Primitive}}" />
+                            </StackPanel>
+                        </Grid>
+                    </cui:AZ.B>
+                </cui:AZ>
+            </StackPanel>
+
+            <StackPanel Grid.Row="1" Spacing="10">
+                <TextBlock
+                    FontSize="16"
+                    FontWeight="SemiBold"
+                    Text="{ag:SR K=BulkActions}" />
+
+                <Grid ColumnDefinitions="*,*,*,*,*" ColumnSpacing="10">
+                    <cui:IconTextButton
+                        Padding="0,10"
+                        HorizontalAlignment="Stretch"
+                        Command="{x:Bind SyncVolumeCommand}"
+                        Icon="&#xE895;"
+                        Orientation="Vertical"
+                        Spacing="-5"
+                        Text="{ag:SR K=Sync}" />
+
+                    <cui:IconTextButton
+                        Grid.Column="1"
+                        Padding="0,10"
+                        HorizontalAlignment="Stretch"
+                        Command="{x:Bind CleanVolumeCommand}"
+                        Icon="&#xEA99;"
+                        Orientation="Vertical"
+                        Spacing="-5"
+                        Text="{ag:SR K=Clean}" />
+
+                    <cui:ABIconTextButton
+                        Grid.Column="2"
+                        Padding="0,10"
+                        HorizontalAlignment="Stretch"
+                        CheckedIcon="&#xE72E;"
+                        CheckedText="{ag:SR K=Secure}"
+                        Command="{x:Bind SecureVolumeCommand}"
+                        Icon="&#xE785;"
+                        IsChecked="{x:Bind SelectedVolumeItem.SecureType, Mode=OneWay, ConverterParameter=Unsecured, Converter={StaticResource Any}}"
+                        Orientation="Vertical"
+                        Spacing="-5"
+                        Text="{ag:SR K=Unsecure}" />
+
+                    <cui:IconTextButton
+                        Grid.Column="3"
+                        Padding="0,10"
+                        HorizontalAlignment="Stretch"
+                        Command="{x:Bind DetailVolumeCommand}"
+                        Icon="&#xE946;"
+                        Orientation="Vertical"
+                        Spacing="-5"
+                        Text="{ag:SR K=Detail}" />
+                </Grid>
+
+                <Grid ColumnDefinitions="*,*,*,*,*" ColumnSpacing="10">
+                    <cui:IconTextButton
+                        Padding="0,10"
+                        HorizontalAlignment="Stretch"
+                        Command="{x:Bind RenameVolumeCommand}"
+                        Icon="&#xE70F;"
+                        Orientation="Vertical"
+                        Spacing="-5"
+                        Text="{ag:SR K=Rename}" />
+
+                    <cui:IconTextButton
+                        Grid.Column="1"
+                        Padding="0,10"
+                        HorizontalAlignment="Stretch"
+                        Command="{x:Bind FormatVolumeCommand}"
+                        Icon="&#xEDA2;"
+                        Orientation="Vertical"
+                        Spacing="-5"
+                        Text="{ag:SR K=Format}" />
+
+                    <cui:IconTextButton
+                        Grid.Column="2"
+                        Padding="0,10"
+                        HorizontalAlignment="Stretch"
+                        Command="{x:Bind CopyFromPcToVolumeCommand}"
+                        Icon="&#xF413;"
+                        Orientation="Vertical"
+                        Spacing="-5"
+                        Text="{ag:SR K=CopyPCToUSBs}"
+                        ToolTipService.ToolTip="{ag:SR K=CopyPCToUSBs}" />
+
+                    <cui:IconTextButton
+                        Grid.Column="3"
+                        Padding="0,10"
+                        HorizontalAlignment="Stretch"
+                        Command="{x:Bind CopyFromVolumeToPcCommand}"
+                        Icon="&#xF413;"
+                        Orientation="Vertical"
+                        Spacing="-5"
+                        Text="{ag:SR K=CopyUSBsToPC}"
+                        ToolTipService.ToolTip="{ag:SR K=CopyUSBsToPC}" />
+
+                    <cui:IconTextButton
+                        Grid.Column="4"
+                        Padding="0,10"
+                        HorizontalAlignment="Stretch"
+                        Command="{x:Bind ad:DialogService.ShowPremiumTargetCommand}"
+                        CommandParameter="{Binding RelativeSource={RelativeSource Self}}"
+                        Icon="&#xE734;"
+                        IsThemeEnabled="True"
+                        Orientation="Vertical"
+                        Scheme="Theme2nd"
+                        Spacing="-5"
+                        Text="{x:Bind cp:PremiumCore.I.ConceptText}"
+                        Visibility="{x:Bind cl:IOLicense.I.Status.IsTrial, Mode=OneWay, Converter={StaticResource Bool}}" />
+                </Grid>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</aw:MainWindowPage>

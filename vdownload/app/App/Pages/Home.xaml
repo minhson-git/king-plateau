@@ -1,0 +1,338 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<a:MainWindowPage
+    x:Class="IOApp.Pages.Home"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:a="using:IOApp"
+    xmlns:af="using:IOApp.Features"
+    xmlns:ag="using:IOApp.Gens"
+    xmlns:ap="using:IOApp.Pages"
+    xmlns:c="using:IOCore"
+    xmlns:cl="using:IOCore.License"
+    xmlns:cme="using:IOCore.MarkupExtensions"
+    xmlns:cui="using:IOCore.UI"
+    xmlns:cuib="using:IOCore.UI.Behaviors"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:mtb="using:XMedia.Tube.Base"
+    NavigationCacheMode="Enabled"
+    mc:Ignorable="d">
+
+    <a:MainWindowPage.Resources>
+        <ap:HomeProxy x:Name="Proxy" _="{x:Bind}" />
+
+        <Flyout x:Name="ConfigurationFlyout">
+            <StackPanel
+                Width="360"
+                CornerRadius="5"
+                Spacing="10">
+                <TextBlock
+                    FontSize="16"
+                    FontWeight="Bold"
+                    Text="{ag:SR K=Settings}" />
+
+                <Grid ColumnDefinitions="Auto,*" ColumnSpacing="5">
+                    <TextBlock
+                        VerticalAlignment="Center"
+                        FontSize="11"
+                        FontWeight="Bold"
+                        Text="{ag:SR K=SaveTo}" />
+                    <cui:TextBoxEx Grid.Column="1" Text="{x:Bind mtb:TubeData.I.OutputPath, Mode=OneWay}">
+                        <cui:TextBoxEx.Style>
+                            <Style TargetType="TextBox">
+                                <Setter Property="IsReadOnly" Value="True" />
+                            </Style>
+                        </cui:TextBoxEx.Style>
+                        <cui:TextBoxEx.ActionButton>
+                            <cui:IconButton cuib:Picker.SingleFolder="{x:Bind mtb:TubeData.I.OutputPath, Mode=TwoWay}" Icon="&#xE8DA;" />
+                        </cui:TextBoxEx.ActionButton>
+                    </cui:TextBoxEx>
+                </Grid>
+
+                <Grid
+                    VerticalAlignment="Center"
+                    ColumnDefinitions="*,Auto"
+                    ColumnSpacing="10">
+                    <CheckBox
+                        Content="{ag:SR K=AutoCaptureLink}"
+                        IsChecked="{x:Bind af:DownloaderData.I.AutoCaptureLink, Mode=TwoWay}"
+                        IsEnabled="{x:Bind cl:IOLicense.I.Status.IsPremium, Mode=OneWay}" />
+                    <cui:InfoButton Title="AutoCaptureLinkDesc" Grid.Column="1" />
+                </Grid>
+            </StackPanel>
+        </Flyout>
+    </a:MainWindowPage.Resources>
+
+    <Grid
+        Padding="10"
+        RowDefinitions="Auto,*"
+        RowSpacing="20">
+        <Grid ColumnDefinitions="Auto,*,Auto">
+            <StackPanel Orientation="Horizontal" Spacing="10">
+                <cui:TextBoxEx
+                    Width="500"
+                    HorizontalAlignment="Center"
+                    Corner="None"
+                    KeyDown="UrlTextBoxComp_KeyDown"
+                    PrefixIcon="&#xE71B;"
+                    Size="LG"
+                    Text="{x:Bind UrlText, Mode=TwoWay}">
+                    <cui:TextBoxEx.PrefixButton>
+                        <cui:IconButton
+                            Command="{x:Bind PasteCommand}"
+                            Icon="&#xE77F;"
+                            Variant="Text" />
+                    </cui:TextBoxEx.PrefixButton>
+                </cui:TextBoxEx>
+
+                <cui:IconTextButton
+                    Command="{x:Bind DownloadCommand}"
+                    Corner="None"
+                    Icon="&#xE896;"
+                    IsThemeEnabled="True"
+                    Scheme="Theme"
+                    Text="{ag:SR K=Download}" />
+            </StackPanel>
+
+            <StackPanel
+                Grid.Column="2"
+                Orientation="Horizontal"
+                Spacing="10">
+                <cui:IconTextButton
+                    Command="{x:Bind OpenSettingMediaDownloadDialogCommand}"
+                    Corner="None"
+                    Text="{ag:SR K=HowToDownload}" />
+
+                <cui:IconButton
+                    Flyout="{StaticResource ConfigurationFlyout}"
+                    Icon="&#xE713;"
+                    Variant="Text" />
+            </StackPanel>
+        </Grid>
+
+        <Grid
+            Grid.Row="1"
+            ColumnDefinitions="300,*"
+            ColumnSpacing="24">
+            <cui:AZ IsA="{x:Bind RefinedDownloadingItems.IsEmpty, Mode=OneWay}">
+                <cui:AZ.A>
+                    <cui:EmptyList
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center"
+                        Icon="&#xE896;"
+                        Text="{ag:SR K=NothingInList}" />
+                </cui:AZ.A>
+                <cui:AZ.B>
+                    <ListView ItemsSource="{x:Bind RefinedDownloadingItems}" SelectionMode="None">
+                        <ListView.ItemContainerStyle>
+                            <Style BasedOn="{StaticResource DefaultListViewItemStyle}" TargetType="ListViewItem">
+                                <Setter Property="Background" Value="Transparent" />
+                                <Setter Property="Padding" Value="0" />
+                            </Style>
+                        </ListView.ItemContainerStyle>
+                        <ListView.ItemTemplate>
+                            <DataTemplate x:DataType="af:DownloadItem">
+                                <StackPanel
+                                    Margin="0,5"
+                                    Padding="10"
+                                    Background="{ThemeResource FieldsetBackground}"
+                                    Spacing="8">
+                                    <TextBlock
+                                        Grid.Column="1"
+                                        VerticalAlignment="Top"
+                                        Foreground="White"
+                                        MaxLines="2"
+                                        Text="{x:Bind FileName, Mode=OneWay}"
+                                        TextWrapping="Wrap" />
+
+                                    <TextBlock Text="{x:Bind Size, Mode=OneWay, Converter={StaticResource FileSizeToText}}" />
+
+                                    <ProgressBar Foreground="{ThemeResource Theme}" Value="{x:Bind Percent, Mode=OneWay}" />
+
+                                    <Grid ColumnDefinitions="Auto,*,Auto,Auto">
+                                        <TextBlock Text="{x:Bind Percent, Mode=OneWay}" />
+
+                                        <cui:ABIconButton
+                                            Grid.Column="2"
+                                            CheckedIcon="&#xE769;"
+                                            Command="{Binding _.ContinuePauseItemCommand, Source={StaticResource Proxy}}"
+                                            CommandParameter="{x:Bind}"
+                                            Icon="&#xE768;"
+                                            IsArcCorner="True"
+                                            IsChecked="{x:Bind Status.IsProcessing, Mode=OneWay}"
+                                            Size="LG"
+                                            Variant="Text"
+                                            Visibility="{x:Bind Type, Mode=OneWay, ConverterParameter=File, Converter={StaticResource Any}}" />
+                                        <cui:IconButton
+                                            Grid.Column="3"
+                                            Command="{Binding _.RemoveItemCommand, Source={StaticResource Proxy}}"
+                                            CommandParameter="{x:Bind}"
+                                            Icon="&#xE712;"
+                                            IsArcCorner="True"
+                                            Size="LG"
+                                            Variant="Text"
+                                            Visibility="{x:Bind Type, Mode=OneWay, ConverterParameter=File, Converter={StaticResource Any}}" />
+                                    </Grid>
+                                </StackPanel>
+                            </DataTemplate>
+                        </ListView.ItemTemplate>
+                    </ListView>
+                </cui:AZ.B>
+            </cui:AZ>
+
+            <Grid
+                Grid.Column="1"
+                Margin="10,0"
+                Padding="10,10,10,0"
+                Background="{ThemeResource PageBackground}"
+                CornerRadius="10,10,0,0"
+                RowDefinitions="Auto,*"
+                RowSpacing="10">
+                <Grid ColumnDefinitions="Auto,120,120,300" ColumnSpacing="10">
+                    <TextBlock
+                        HorizontalAlignment="Right"
+                        VerticalAlignment="Center"
+                        FontSize="13"
+                        Text="{x:Bind RefinedDownloadedItems.Count, Mode=OneWay, Converter={StaticResource ItemCounter}}" />
+
+                    <Grid
+                        Grid.Column="1"
+                        BorderBrush="{ThemeResource Border}"
+                        BorderThickness="1"
+                        ColumnDefinitions="*,Auto">
+                        <TextBlock
+                            Margin="10,0,0,0"
+                            VerticalAlignment="Center"
+                            Text="{x:Bind FilterCheckableMenuFlyout.CheckedItem.OriginalText, Mode=OneWay}" />
+                        <cui:IconButton
+                            Grid.Column="1"
+                            Corner="None"
+                            Flyout="{x:Bind FilterCheckableMenuFlyout}"
+                            Icon="&#xE71C;"
+                            IsEnabled="{x:Bind Status.IsNotLoading, Mode=OneWay}"
+                            IsThemeEnabled="True"
+                            Scheme="Theme" />
+                    </Grid>
+
+                    <Grid
+                        Grid.Column="2"
+                        BorderBrush="{ThemeResource Border}"
+                        BorderThickness="1"
+                        ColumnDefinitions="*,Auto">
+                        <TextBlock
+                            Margin="10,0,0,0"
+                            VerticalAlignment="Center"
+                            Text="{x:Bind SortCheckableMenuFlyout.CheckedItem.OriginalText, Mode=OneWay}" />
+                        <cui:IconButton
+                            Grid.Column="1"
+                            Corner="None"
+                            Flyout="{x:Bind SortCheckableMenuFlyout}"
+                            Icon="&#xE8CB;"
+                            IsEnabled="{x:Bind Status.IsNotLoading, Mode=OneWay}"
+                            IsThemeEnabled="True"
+                            Scheme="Theme" />
+                    </Grid>
+
+                    <cui:TextBoxEx
+                        Grid.Column="3"
+                        VerticalAlignment="Stretch"
+                        Corner="None"
+                        IsEnabled="{x:Bind Status.IsNotLoading, Mode=OneWay}"
+                        PrefixIcon="&#xE71E;"
+                        Text="{x:Bind SearchTerm, Mode=TwoWay}">
+                        <cui:TextBoxEx.Style>
+                            <Style TargetType="TextBox">
+                                <Setter Property="PlaceholderText" Value="{ag:SR K=Search}" />
+                            </Style>
+                        </cui:TextBoxEx.Style>
+                    </cui:TextBoxEx>
+                </Grid>
+
+                <cui:AZ Grid.Row="1" IsA="{x:Bind RefinedDownloadedItems.IsEmpty, Mode=OneWay}">
+                    <cui:AZ.A>
+                        <cui:EmptyList
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Icon="&#xEA55;"
+                            Text="{ag:SR K=NothingInList}" />
+                    </cui:AZ.A>
+                    <cui:AZ.B>
+                        <ListView ItemsSource="{x:Bind RefinedDownloadedItems.ViewItems}" SelectionMode="None">
+                            <ListView.Header>
+                                <Grid
+                                    Padding="0,10"
+                                    HorizontalAlignment="Stretch"
+                                    ColumnDefinitions="*,200,60,120"
+                                    ColumnSpacing="4">
+                                    <TextBlock
+                                        Margin="15,0,0,0"
+                                        FontWeight="Bold"
+                                        Text="{ag:SR K=Name}" />
+                                    <TextBlock
+                                        Grid.Column="1"
+                                        Margin="5,0,0,0"
+                                        FontWeight="Bold"
+                                        Text="{ag:SR K=Location}"
+                                        TextAlignment="Left" />
+                                    <TextBlock
+                                        Grid.Column="2"
+                                        Margin="5,0,0,0"
+                                        FontWeight="Bold"
+                                        Text="{ag:SR K=Size}"
+                                        TextAlignment="Left" />
+                                </Grid>
+                            </ListView.Header>
+                            <ListView.ItemTemplate>
+                                <DataTemplate x:DataType="af:DownloadItem">
+                                    <Grid
+                                        Padding="0,10"
+                                        HorizontalAlignment="Stretch"
+                                        ColumnDefinitions="*,200,60,120"
+                                        ColumnSpacing="4">
+                                        <TextBlock
+                                            VerticalAlignment="Center"
+                                            FontSize="14"
+                                            FontWeight="SemiBold"
+                                            Text="{x:Bind FileName, Mode=OneWay}"
+                                            TextWrapping="Wrap" />
+
+                                        <TextBlock
+                                            Grid.Column="1"
+                                            VerticalAlignment="Center"
+                                            FontSize="14"
+                                            Text="{x:Bind OutputFolderPath, Mode=OneWay}"
+                                            TextWrapping="Wrap" />
+
+                                        <TextBlock
+                                            Grid.Column="2"
+                                            Width="80"
+                                            VerticalAlignment="Center"
+                                            Text="{x:Bind OutputInfo.FileSize, Mode=OneWay, Converter={StaticResource FileSizeToText}}" />
+
+                                        <StackPanel
+                                            Grid.Column="3"
+                                            HorizontalAlignment="Right"
+                                            Orientation="Horizontal">
+                                            <cui:IconButton
+                                                Command="{x:Bind c:Commands.RevealInFileExplorerCommand}"
+                                                CommandParameter="{x:Bind OutputInfo.FullName}"
+                                                Icon="&#xE8E5;"
+                                                IsEnabled="{x:Bind OutputInfo.Exists, Mode=OneWay}"
+                                                Variant="Text" />
+
+                                            <cui:IconButton
+                                                Command="{Binding _.RemoveItemCommand, Source={StaticResource Proxy}}"
+                                                CommandParameter="{x:Bind}"
+                                                Icon="&#xE74D;"
+                                                Variant="Text" />
+                                        </StackPanel>
+                                    </Grid>
+                                </DataTemplate>
+                            </ListView.ItemTemplate>
+                        </ListView>
+                    </cui:AZ.B>
+                </cui:AZ>
+            </Grid>
+        </Grid>
+    </Grid>
+</a:MainWindowPage>

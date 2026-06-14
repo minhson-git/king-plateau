@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ap:BaseInfoDialog
+    x:Class="IOApp.Pages.DiskInfoDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:af="using:IOApp.Features"
+    xmlns:ag="using:IOApp.Gens"
+    xmlns:ap="using:IOApp.Pages"
+    xmlns:cui="using:IOCore.UI"
+    xmlns:cuib="using:IOCore.UI.Behaviors"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    NavigationCacheMode="Enabled"
+    mc:Ignorable="d">
+
+    <ap:BaseInfoDialog.Resources>
+        <af:HealthStatusColorConverter x:Key="HealthStatusColor" />
+    </ap:BaseInfoDialog.Resources>
+
+    <Grid
+        Width="600"
+        Height="540"
+        Padding="10">
+        <ScrollViewer>
+            <StackPanel Padding="10" Spacing="10">
+                <TextBlock>
+                    <Run
+                        FontSize="18"
+                        FontWeight="SemiBold"
+                        Text="{ag:SR K=DiskInformation}" />
+                    <LineBreak />
+                    <Run FontSize="11" Text="{x:Bind DiskItem.DiskInfo.DriveKindInfo.Text, Mode=OneWay}" />
+                </TextBlock>
+
+                <StackPanel
+                    Padding="10"
+                    BorderBrush="{ThemeResource Border}"
+                    BorderThickness="1"
+                    CornerRadius="10"
+                    Spacing="10">
+                    <StackPanel Orientation="Horizontal" Spacing="10">
+                        <cui:SquareIcon
+                            cuib:ColorModifier.BackgroundOpacity="0.05"
+                            Background="{x:Bind DiskItem.DiskInfo.DriveKindInfo.PrimaryColor, Mode=OneWay, Converter={StaticResource ColorToBrush}}"
+                            Foreground="{x:Bind DiskItem.DiskInfo.DriveKindInfo.PrimaryColor, Mode=OneWay, Converter={StaticResource ColorToBrush}}"
+                            Icon="{x:Bind DiskItem.DiskInfo.DriveKindInfo.Icon, Mode=OneWay}" />
+
+                        <TextBlock>
+                            <Run
+                                FontSize="22"
+                                FontWeight="Bold"
+                                Foreground="{ThemeResource TextFillColorPrimaryBrush}"
+                                Text="{x:Bind DiskItem.DiskInfo.Caption}" />
+                            <LineBreak />
+                            <Run
+                                FontSize="14"
+                                Foreground="{ThemeResource TextFillColorSecondaryBrush}"
+                                Text="{x:Bind DiskItem.DiskInfo.DeviceID}" />
+                        </TextBlock>
+                    </StackPanel>
+
+                    <Grid
+                        ColumnDefinitions="*,*"
+                        ColumnSpacing="10"
+                        RowDefinitions="Auto,Auto,Auto"
+                        RowSpacing="10">
+                        <cui:LabelButton Label="{ag:SR K=ModelName, UseCase=UpperCase}" Value="{x:Bind DiskItem.DiskInfo.Model, Mode=OneWay}" />
+
+                        <cui:LabelButton
+                            Grid.Column="1"
+                            Label="{ag:SR K=Serial,
+                                          UseCase=UpperCase}"
+                            Value="{x:Bind DiskItem.DiskInfo.SerialNumber, Mode=OneWay}" />
+
+                        <cui:LabelButton
+                            Grid.Row="1"
+                            Label="{ag:SR K=Interface,
+                                          UseCase=UpperCase}"
+                            Value="{x:Bind DiskItem.DiskInfo.BusType, Mode=OneWay}" />
+                        <cui:LabelButton
+                            Grid.Row="1"
+                            Grid.Column="1"
+                            Label="{ag:SR K=FirmwareVersion,
+                                          UseCase=UpperCase}"
+                            Value="{x:Bind DiskItem.DiskInfo.FirmwareRevision, Mode=OneWay}" />
+
+                        <cui:LabelButton
+                            Grid.Row="2"
+                            Label="{ag:SR K=Size,
+                                          UseCase=UpperCase}"
+                            Value="{x:Bind DiskItem.Size, Mode=OneWay, Converter={StaticResource FileSizeToText}}" />
+                        <cui:LabelButton
+                            Grid.Row="2"
+                            Grid.Column="1"
+                            Label="{ag:SR K=Partitions,
+                                          UseCase=UpperCase}"
+                            Value="{x:Bind DiskItem.DiskInfo.Partitions, Mode=OneWay}" />
+                    </Grid>
+
+                    <StackPanel Spacing="10" Visibility="{x:Bind DiskItem.Score, Mode=OneWay, ConverterParameter=79, Converter={StaticResource LessThan}}">
+                        <Grid
+                            Padding="10"
+                            Background="{ThemeResource ForegroundLight}"
+                            ColumnDefinitions="*,Auto"
+                            ColumnSpacing="10"
+                            CornerRadius="10">
+                            <TextBlock TextWrapping="WrapWholeWords">
+                                <Run
+                                    FontSize="18"
+                                    FontWeight="SemiBold"
+                                    Text="{ag:SR K=PerformanceDegradation}" />
+                                <LineBreak />
+                                <Run Text="{ag:SR K=PerformanceDegradationDesc}" />
+                            </TextBlock>
+
+                            <TextBlock
+                                Grid.Column="1"
+                                FontSize="11"
+                                FontWeight="SemiBold"
+                                Foreground="{x:Bind DiskItem.DiskInfo.Status, Mode=OneWay, Converter={StaticResource HealthStatusColor}}"
+                                HorizontalTextAlignment="Right">
+                                <Run
+                                    FontSize="24"
+                                    FontWeight="Normal"
+                                    Text="{x:Bind DiskItem.Score, Mode=OneWay}" />
+                                <LineBreak />
+                                <Run Text="{ag:SR K=Status, UseCase=UpperCase}" />
+                                <Run Text=": " />
+                                <Run Text="{x:Bind DiskItem.DiskInfo.Status, Mode=OneWay}" />
+                            </TextBlock>
+                        </Grid>
+
+                        <StackPanel
+                            Margin="0,20,0,0"
+                            Padding="10"
+                            HorizontalAlignment="Stretch"
+                            Background="{ThemeResource ForegroundLight}"
+                            BorderBrush="{ThemeResource ThemeSecondary}"
+                            BorderThickness="1"
+                            CornerRadius="10"
+                            Spacing="10">
+                            <TextBlock
+                                VerticalAlignment="Center"
+                                FontSize="16"
+                                FontWeight="Bold"
+                                Foreground="{ThemeResource ThemeSecondary}"
+                                Text="{ag:SR K=RecommendedAction}" />
+
+                            <TextBlock
+                                LineHeight="22"
+                                Text="{ag:SR K=CleanWarningDesc2}"
+                                TextWrapping="WrapWholeWords" />
+
+                            <cui:IconTextButton
+                                HorizontalAlignment="Center"
+                                Command="{x:Bind OptimizeCommand}"
+                                Icon="&#xEDDA;"
+                                IsThemeEnabled="True"
+                                Scheme="Theme"
+                                Size="XXL"
+                                Text="{ag:SR K=Optimize}" />
+                        </StackPanel>
+                    </StackPanel>
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</ap:BaseInfoDialog>
